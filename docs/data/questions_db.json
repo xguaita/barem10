@@ -1,40 +1,40 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-11-25T16:19:21Z",
+  "generated_at": "2026-12-03T16:38:30Z",
   "idioma": "ca",
   "stats": {
-    "total_exams": 22,
-    "total_raw_questions": 2070,
+    "total_exams": 24,
+    "total_raw_questions": 2250,
     "excluded_annulled": 1,
-    "duplicates_merged": 414,
-    "total_unique_questions": 1655,
-    "questions_appearing_in_multiple_exams": 370,
-    "same_stem_different_options_groups": 62,
+    "duplicates_merged": 445,
+    "total_unique_questions": 1804,
+    "questions_appearing_in_multiple_exams": 393,
+    "same_stem_different_options_groups": 75,
     "organisms_distribution": {
       "Consell de Mallorca": 18,
-      "IMAS": 4
+      "IMAS": 6
     },
     "subgroups_distribution": {
       "A1": 8,
-      "A2": 13,
+      "A2": 15,
       "B": 1
     },
     "topics_distribution": {
-      "Constitució Espanyola": 264,
-      "Règim local": 237,
-      "Consells Insulars i Consell de Mallorca": 234,
-      "Procediment administratiu i règim jurídic": 153,
+      "Constitució Espanyola": 274,
+      "Règim local": 257,
+      "Consells Insulars i Consell de Mallorca": 253,
+      "Procediment administratiu i règim jurídic": 179,
+      "Igualtat i violència de gènere": 123,
       "Unió Europea": 118,
-      "Igualtat i violència de gènere": 112,
-      "Estatut d'Autonomia de les Illes Balears": 103,
-      "Protecció de dades": 97,
-      "Prevenció de riscos laborals": 90,
-      "Transparència i bon govern": 76,
-      "Funció pública i empleats públics": 58,
-      "Hisendes locals i pressuposts": 42,
+      "Estatut d'Autonomia de les Illes Balears": 114,
+      "Prevenció de riscos laborals": 105,
+      "Protecció de dades": 99,
+      "Transparència i bon govern": 83,
+      "Funció pública i empleats públics": 72,
+      "Hisendes locals i pressuposts": 54,
       "Serveis públics i patrimoni de les administracions": 35,
+      "IMAS": 15,
       "Agenda 2030 i sostenibilitat": 15,
-      "IMAS": 13,
       "Contractació pública": 8
     }
   },
@@ -77,6 +77,26 @@
       "idioma_original": "ca",
       "fitxer_preguntes": "downloads/3163/Qüestionari 1.pdf",
       "fitxer_respostes": "downloads/3163/Full de respostes qüestionari 1.pdf",
+      "total_preguntes": 90
+    },
+    "3683": {
+      "organisme": "IMAS",
+      "any": 2026,
+      "categoria": "Administració especial – Graduat/ada social (COP03/26)",
+      "subgrup": "A2",
+      "idioma_original": "ca",
+      "fitxer_preguntes": "downloads/3683/Qüestionari 1_CAT.pdf",
+      "fitxer_respostes": "downloads/3683/Full respostes qüestionari 1_CAT.pdf",
+      "total_preguntes": 90
+    },
+    "3697": {
+      "organisme": "IMAS",
+      "any": 2026,
+      "categoria": "Administració especial – Arquitectura tècnica (COP06/26)",
+      "subgrup": "A2",
+      "idioma_original": "ca",
+      "fitxer_preguntes": "downloads/3697/QÜESTIONARI 1-CATALÀ.pdf",
+      "fitxer_respostes": "downloads/3697/Full_respostes_Qüestionari_1.pdf",
       "total_preguntes": 90
     },
     "149296": {
@@ -389,6 +409,11 @@
           "exam_id": "2791",
           "numero": 6,
           "es_reserva": false
+        },
+        {
+          "exam_id": "3697",
+          "numero": 27,
+          "es_reserva": false
         }
       ]
     },
@@ -649,6 +674,11 @@
           "exam_id": "2791",
           "numero": 19,
           "es_reserva": false
+        },
+        {
+          "exam_id": "3697",
+          "numero": 18,
+          "es_reserva": false
         }
       ]
     },
@@ -749,6 +779,11 @@
           "exam_id": "2791",
           "numero": 24,
           "es_reserva": false
+        },
+        {
+          "exam_id": "3697",
+          "numero": 53,
+          "es_reserva": false
         }
       ]
     },
@@ -813,6 +848,16 @@
         {
           "exam_id": "2791",
           "numero": 27,
+          "es_reserva": false
+        },
+        {
+          "exam_id": "3683",
+          "numero": 75,
+          "es_reserva": false
+        },
+        {
+          "exam_id": "3697",
+          "numero": 37,
           "es_reserva": false
         }
       ]
@@ -1134,6 +1179,11 @@
           "exam_id": "3163",
           "numero": 53,
           "es_reserva": false
+        },
+        {
+          "exam_id": "3683",
+          "numero": 72,
+          "es_reserva": false
         }
       ]
     },
@@ -1359,6 +1409,11 @@
           "exam_id": "2791",
           "numero": 52,
           "es_reserva": false
+        },
+        {
+          "exam_id": "3697",
+          "numero": 6,
+          "es_reserva": false
         }
       ]
     },
@@ -1383,6 +1438,11 @@
         {
           "exam_id": "3163",
           "numero": 61,
+          "es_reserva": false
+        },
+        {
+          "exam_id": "3697",
+          "numero": 35,
           "es_reserva": false
         }
       ]
@@ -1719,6 +1779,11 @@
           "exam_id": "3163",
           "numero": 6,
           "es_reserva": false
+        },
+        {
+          "exam_id": "3683",
+          "numero": 61,
+          "es_reserva": false
         }
       ]
     },
@@ -1763,6 +1828,11 @@
         {
           "exam_id": "2791",
           "numero": 70,
+          "es_reserva": false
+        },
+        {
+          "exam_id": "3683",
+          "numero": 10,
           "es_reserva": false
         }
       ]
@@ -3149,6 +3219,11 @@
           "exam_id": "3163",
           "numero": 21,
           "es_reserva": false
+        },
+        {
+          "exam_id": "3697",
+          "numero": 63,
+          "es_reserva": false
         }
       ]
     },
@@ -3188,6 +3263,11 @@
         {
           "exam_id": "2828",
           "numero": 49,
+          "es_reserva": false
+        },
+        {
+          "exam_id": "3697",
+          "numero": 59,
           "es_reserva": false
         }
       ]
@@ -3349,6 +3429,11 @@
           "exam_id": "2828",
           "numero": 56,
           "es_reserva": false
+        },
+        {
+          "exam_id": "3683",
+          "numero": 33,
+          "es_reserva": false
         }
       ]
     },
@@ -3433,6 +3518,11 @@
         {
           "exam_id": "2828",
           "numero": 60,
+          "es_reserva": false
+        },
+        {
+          "exam_id": "3683",
+          "numero": 74,
           "es_reserva": false
         }
       ]
@@ -3764,6 +3854,11 @@
           "exam_id": "3163",
           "numero": 24,
           "es_reserva": false
+        },
+        {
+          "exam_id": "3697",
+          "numero": 11,
+          "es_reserva": false
         }
       ]
     },
@@ -3788,6 +3883,11 @@
         {
           "exam_id": "3163",
           "numero": 26,
+          "es_reserva": false
+        },
+        {
+          "exam_id": "3697",
+          "numero": 87,
           "es_reserva": false
         }
       ]
@@ -4994,6 +5094,11 @@
           "exam_id": "2936",
           "numero": 37,
           "es_reserva": false
+        },
+        {
+          "exam_id": "3697",
+          "numero": 20,
+          "es_reserva": false
         }
       ]
     },
@@ -5354,6 +5459,11 @@
           "exam_id": "2936",
           "numero": 55,
           "es_reserva": false
+        },
+        {
+          "exam_id": "3683",
+          "numero": 46,
+          "es_reserva": false
         }
       ]
     },
@@ -5673,6 +5783,11 @@
         {
           "exam_id": "2936",
           "numero": 72,
+          "es_reserva": false
+        },
+        {
+          "exam_id": "3683",
+          "numero": 7,
           "es_reserva": false
         }
       ]
@@ -6314,6 +6429,16 @@
           "exam_id": "3163",
           "numero": 10,
           "es_reserva": false
+        },
+        {
+          "exam_id": "3683",
+          "numero": 19,
+          "es_reserva": false
+        },
+        {
+          "exam_id": "3697",
+          "numero": 81,
+          "es_reserva": false
         }
       ]
     },
@@ -6353,6 +6478,11 @@
         {
           "exam_id": "3163",
           "numero": 20,
+          "es_reserva": false
+        },
+        {
+          "exam_id": "3683",
+          "numero": 4,
           "es_reserva": false
         }
       ]
@@ -6553,6 +6683,11 @@
         {
           "exam_id": "3163",
           "numero": 42,
+          "es_reserva": false
+        },
+        {
+          "exam_id": "3683",
+          "numero": 78,
           "es_reserva": false
         }
       ]
@@ -7192,6 +7327,3026 @@
       "aparicions": [
         {
           "exam_id": "3163",
+          "numero": 89,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_6900ed9b5b47",
+      "pregunta": "D'acord amb la Constitució espanyola de 1978, assenyala l'afirmació INCORRECTA.",
+      "respostes": {
+        "a": "La forma política de l'Estat espanyol és la Monarquia parlamentaria.",
+        "b": "La sobirania nacional resideix a les Corts Generals, com a representants del poble espanyol.",
+        "c": "La justícia constitueix un dels valors superiors de l'ordenament jurídic.",
+        "d": "Espanya es constitueix en un Estat social i democràtic de dret."
+      },
+      "correcta": "b",
+      "tema": "Constitució Espanyola",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3683",
+          "numero": 1,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_0e8048cec708",
+      "pregunta": "Si el pressupost no entra en vigor el primer dia de l'exercici:",
+      "respostes": {
+        "a": "S'aplica el pressupost de la comunitat autònoma.",
+        "b": "Es paralitza tota l'activitat econòmica de l'entitat.",
+        "c": "Es prorroga automàticament el pressupost anterior.",
+        "d": "L'interventor n'ha d'aprovar un de provisional."
+      },
+      "correcta": "c",
+      "tema": "Constitució Espanyola",
+      "opcions_barajables": false,
+      "aparicions": [
+        {
+          "exam_id": "3683",
+          "numero": 2,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_a840c7e4856b",
+      "pregunta": "Conforme a la Llei 31/1995, de 8 de novembre, de prevenció de riscos laborals, l’empresari té el:",
+      "respostes": {
+        "a": "Dret de protecció dels treballadors davant els riscos laborals.",
+        "b": "Cap de les respostes és correcta.",
+        "c": "Deure de protecció dels treballadors davant els riscos laborals.",
+        "d": "Dret de prevenció als treballadors, davant els riscos laborals."
+      },
+      "correcta": "c",
+      "tema": "Prevenció de riscos laborals",
+      "opcions_barajables": false,
+      "aparicions": [
+        {
+          "exam_id": "3683",
+          "numero": 3,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_2172deb9d04c",
+      "pregunta": "El President del Consell de Transparència i Bon Govern exercirà les funcions següents:",
+      "respostes": {
+        "a": "Adoptar criteris d’interpretació uniforme de les obligacions contingudes en la Llei 19/2013, de 9 de desembre, de transparència, accés a la informació pública i bon govern.",
+        "b": "Vetllar pel compliment de les obligacions de publicitat contingudes en el capítol II del títol I d’acord amb el que preveu l’article 9 de la Llei 19/2013, de 9 de desembre, de transparència, accés a la informació pública i bon govern.",
+        "c": "Totes les respostes són correctes.",
+        "d": "Conèixer les reclamacions que es presentin en aplicació de l’article 24 de la Llei 19/2013, de 19 de desembre, de Transparència, accés a la informació pública i bon govern."
+      },
+      "correcta": "c",
+      "tema": "Transparència i bon govern",
+      "opcions_barajables": false,
+      "aparicions": [
+        {
+          "exam_id": "3683",
+          "numero": 5,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_843ecd5cf5bd",
+      "pregunta": "L’article 17 de la Llei 31/1995, de 8 de novembre, de prevenció de riscos laborals, indica que els equips de protecció individual s’han d’utilitzar quan:",
+      "respostes": {
+        "a": "Existeixi qualsevol risc, per petit que sigui.",
+        "b": "Ho sol·liciti un treballador exposat a un risc.",
+        "c": "Els riscos no es puguin evitar o no es puguin limitar suficientment per mitjans tècnics de protecció col·lectiva.",
+        "d": "Ho estableixi el conveni col·lectiu."
+      },
+      "correcta": "c",
+      "tema": "Prevenció de riscos laborals",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3683",
+          "numero": 6,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_6d7afdb3a0a5",
+      "pregunta": "Es pot interposar un recurs de reposició contra un acte que posa fi a la via administrativa:",
+      "respostes": {
+        "a": "Sí, si s’ha produït la desestimació presumpta del recurs de reposició.",
+        "b": "No, només contra actes que no posen fi a la via administrativa.",
+        "c": "Sí, davant l’òrgan superior.",
+        "d": "Sí, pot ser recorregut potestativament davant el mateix òrgan que l’hagi dictat."
+      },
+      "correcta": "d",
+      "tema": "Procediment administratiu i règim jurídic",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3683",
+          "numero": 8,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_061df15bf258",
+      "pregunta": "Segons la Llei 39/2015, d’1 d'octubre, del procediment administratiu comú de les administracions públiques, la impossibilitat material de continuar el procediment per causes sobrevingudes:",
+      "respostes": {
+        "a": "No produirà la terminació del procediment.",
+        "b": "Produirà la terminació del procediment, la resolució que es dicti no necessitarà ser motivada.",
+        "c": "Produirà la terminació del procediment, la resolució que es dicti haurà de ser motivada en tot cas.",
+        "d": "No produirà la terminació del procediment, però la resolució que es dicti haurà de ser motivada."
+      },
+      "correcta": "c",
+      "tema": "Procediment administratiu i règim jurídic",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3683",
+          "numero": 9,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_6dd9e14157e4",
+      "pregunta": "Quin marge competencial tenen les comunitats autònomes en relació amb el règim local, segons el marc constitucional i estatutari?",
+      "respostes": {
+        "a": "Només poden aprovar circulars internes sense rang de llei.",
+        "b": "No tenen cap competència normativa, estant tot reservat a l'Estat.",
+        "c": "Tenen competència exclusiva i plena per a regular el règim local sense subjecció a la llei estatal de bases.",
+        "d": "Desenvolupen la legislació bàsica de l'Estat i exerceixen competències de tutela i foment de l'autonomia local."
+      },
+      "correcta": "d",
+      "tema": "Règim local",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3683",
+          "numero": 11,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_3bba4f319bf1",
+      "pregunta": "En relació amb l'educació, l’Estatut d’Autonomia disposa que:",
+      "respostes": {
+        "a": "Es garantirà la gratuïtat de l'ensenyament en tots els nivells educatius.",
+        "b": "Es garantirà la gratuïtat de l'ensenyament en els nivells obligatoris i en els altres nivells que s'estableixin per llei.",
+        "c": "Es garantirà la gratuïtat de l'ensenyament en els nivells obligatoris.",
+        "d": "Es garantirà la gratuïtat de l'ensenyament en els nivells educatius que s'estableixin per llei."
+      },
+      "correcta": "b",
+      "tema": "Estatut d'Autonomia de les Illes Balears",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3683",
+          "numero": 12,
+          "es_reserva": false
+        },
+        {
+          "exam_id": "3697",
+          "numero": 90,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_b10648f15083",
+      "pregunta": "La disposició o compromís de la despesa és:",
+      "respostes": {
+        "a": "Un acte sense rellevància davant de tercers.",
+        "b": "Un acte mitjançant el qual s’acorda la realització d’una despesa prèviament autoritzada, per una quantia determinada, i vincula l’entitat local.",
+        "c": "Només una previsió comptable.",
+        "d": "L’aprovació del pressupost anual."
+      },
+      "correcta": "b",
+      "tema": "Règim local",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3683",
+          "numero": 13,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_221ebd74556b",
+      "pregunta": "Quines lleis no poden aprovar les comissions permanents per delegació del Ple del Parlament Balear?",
+      "respostes": {
+        "a": "Lleis de bases i els pressuposts.",
+        "b": "Cap.",
+        "c": "Només les de procediment.",
+        "d": "Totes."
+      },
+      "correcta": "a",
+      "tema": "Estatut d'Autonomia de les Illes Balears",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3683",
+          "numero": 14,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_260b0aea1e15",
+      "pregunta": "L’Estatut d’Autonomia de les Illes Balears, va suposar l’establiment d'un sistema d’autogovern de les illes de Mallorca, de Menorca, d’Eivissa i Formentera, i es va aprovar per:",
+      "respostes": {
+        "a": "Llei Orgànica 7/1983, de 25 de febrer.",
+        "b": "Llei Orgànica 1/1983, de 25 de febrer.",
+        "c": "Llei Orgànica 2/1983, de 25 de febrer.",
+        "d": "Llei Orgànica 3/1983, de 25 de febrer."
+      },
+      "correcta": "c",
+      "tema": "Estatut d'Autonomia de les Illes Balears",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3683",
+          "numero": 15,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_7b2dfeac73d7",
+      "pregunta": "Durant una sessió ordinària del Ple del Consell de Mallorca, el nombre legal de membres del qual és 33, queden presents 10 consellers, inclosa la persona que presideix. La Secretaria continua present. Segons l’article 78.1 del Reglament orgànic, pot continuar vàlidament la sessió en aquestes condicions?",
+      "respostes": {
+        "a": "Sí, fins que conclogui l’assumpte que es debatia quan es va reduir l’assistència.",
+        "b": "Sí, si els membres presents acorden continuar per majoria absoluta.",
+        "c": "No, perquè han de romandre almenys 11 membres de la corporació durant tota la sessió.",
+        "d": "Sí, perquè el mínim d’11 membres només es comprova a l’inici de la sessió."
+      },
+      "correcta": "c",
+      "tema": "Consells Insulars i Consell de Mallorca",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3683",
+          "numero": 16,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_4ab84a59ae62",
+      "pregunta": "El Consell de Transparència i Bon Govern té encomanades les funcions següents:",
+      "respostes": {
+        "a": "Totes les respostes són correctes.",
+        "b": "Adoptar recomanacions per al millor compliment de les obligacions contingudes en la Llei 19/2013, de 9 de desembre, de transparència, accés a la informació pública i bon govern.",
+        "c": "Informar preceptivament els projectes normatius de caràcter estatal que desenvolupin la Llei 19/2013, de 9 de desembre, de transparència, accés a la informació pública i bon govern o que estiguin relacionats amb el seu objecte.",
+        "d": "Assessorar en matèria de transparència, accés a la informació pública i bon govern."
+      },
+      "correcta": "a",
+      "tema": "Transparència i bon govern",
+      "opcions_barajables": false,
+      "aparicions": [
+        {
+          "exam_id": "3683",
+          "numero": 17,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_5993cf048be0",
+      "pregunta": "L'empresari haurà de considerar les capacitats professionals dels treballadors en matèria de seguretat i salut:",
+      "respostes": {
+        "a": "En el moment d'encomanar-los les tasques.",
+        "b": "Només després de la contractació.",
+        "c": "Exclusivament quan existeixi una situació de risc greu en el lloc de feina.",
+        "d": "Únicament durant l'avaluació de riscos del lloc de feina."
+      },
+      "correcta": "a",
+      "tema": "Prevenció de riscos laborals",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3683",
+          "numero": 18,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_faf3b79be0c7",
+      "pregunta": "Quan es constitueix el Parlament de les Illes Balears després de la celebració de les eleccions?",
+      "respostes": {
+        "a": "Dins el termini màxim de vint dies.",
+        "b": "Dins el termini mínim de vint dies.",
+        "c": "Dins el termini màxim de trenta dies.",
+        "d": "Dins el termini mínim de trenta dies."
+      },
+      "correcta": "c",
+      "tema": "Estatut d'Autonomia de les Illes Balears",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3683",
+          "numero": 20,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_21f95b9d6adf",
+      "pregunta": "D’acord amb el principi d’autonomia local, els municipis (article 1 de la Llei 7/1985, de 2 d’abril, de Bases de règim local):",
+      "respostes": {
+        "a": "Totes les respostes són correctes.",
+        "b": "La província gaudeix d’idèntica autonomia per a la gestió dels interessos respectius.",
+        "c": "L’illa, si escau, gaudeix d’idèntica autonomia per a la gestió dels interessos respectius.",
+        "d": "Els municipis gestionen amb autonomia els interessos propis de les corresponents col·lectivitats."
+      },
+      "correcta": "a",
+      "tema": "Règim local",
+      "opcions_barajables": false,
+      "aparicions": [
+        {
+          "exam_id": "3683",
+          "numero": 21,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_faa28576b7f5",
+      "pregunta": "De conformitat amb el que disposa la Llei 39/2015, d'1 d'octubre, del Procediment Administratiu Comú de les Administracions Públiques, tret que en la norma corresponent es fixi termini diferent, els tràmits que hagin d’executar els interessats hauran de realitzar-se en el termini de:",
+      "respostes": {
+        "a": "Quinze dies a partir del següent al de la notificació del corresponent acte.",
+        "b": "Quinze dies a partir del dia de notificació del corresponent acte.",
+        "c": "Deu dies a partir del següent al de la notificació del corresponent acte.",
+        "d": "Deu dies a partir del dia de la notificació del corresponent acte."
+      },
+      "correcta": "c",
+      "tema": "Procediment administratiu i règim jurídic",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3683",
+          "numero": 22,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_0ae0984f8445",
+      "pregunta": "De conformitat amb l’article 17 de la llei 4/2022, de 28 de juny, de consells insulars, quina de les atribucions següents correspon al ple del consell insular?",
+      "respostes": {
+        "a": "Impulsar l’acció de govern.",
+        "b": "Desenvolupar la gestió econòmica i autoritzar despeses, i dur a terme qualsevol altre acte de gestió pressupostària en l’àmbit de la seva competència i d’acord amb el pressupost.",
+        "c": "Adoptar la moció de censura al president i al vicepresident.",
+        "d": "Exercir la iniciativa legislativa d'acord amb l'Estatut d'Autonomia."
+      },
+      "correcta": "d",
+      "tema": "Consells Insulars i Consell de Mallorca",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3683",
+          "numero": 23,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_cd096f02da78",
+      "pregunta": "Qui pot ser elegit diputat del Parlament de les Illes Balears?",
+      "respostes": {
+        "a": "Els ciutadans espanyols residents a les Illes Balears i inscrits en el cens electoral d’aquestes, sempre que siguin majors de vint-i-un anys i es trobin en exercici ple dels seus drets civils i polítics.",
+        "b": "Els ciutadans espanyols residents a les Illes Balears i inscrits en el cens electoral d’aquestes, sempre que siguin majors d’edat i es trobin en exercici ple dels seus drets socials i econòmics.",
+        "c": "Els ciutadans espanyols residents a les Illes Balears i inscrits en el cens electoral d’aquestes, sempre que siguin majors d’edat i es trobin en exercici ple dels seus drets civils i polítics.",
+        "d": "Els ciutadans espanyols residents a Espanya, sempre que siguin majors d’edat i es trobin en exercici ple dels seus drets civils i polítics."
+      },
+      "correcta": "c",
+      "tema": "Estatut d'Autonomia de les Illes Balears",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3683",
+          "numero": 24,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_a68b3ace13fb",
+      "pregunta": "De conformitat amb la Llei 39/2015, d'1 d'octubre, del procediment administratiu comú de les administracions públiques, tindran capacitat d'obrar davant les administracions públiques. Indica la resposta INCORRECTA:",
+      "respostes": {
+        "a": "Quan la Llei així ho declari expressament, els grups d'afectats, les unions i les entitats sense personalitat jurídica i els patrimonis independents o autònoms.",
+        "b": "Els menors d'edat per a l'exercici i la defensa d'aquells dels seus drets i interessos l'actuació dels quals estigui permesa per l'ordenament jurídic sense l'assistència de la persona que exerceixi la pàtria potestat, tutela o curatela.",
+        "c": "Les persones físiques o jurídiques que tinguin capacitat d'obrar d'acord amb les normes civils.",
+        "d": "Els menors incapacitats, quan l'extensió de la incapacitació afecti l'exercici i la defensa dels drets o interessos de què es tracti."
+      },
+      "correcta": "d",
+      "tema": "Procediment administratiu i règim jurídic",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3683",
+          "numero": 25,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_8e3d0bc170c5",
+      "pregunta": "D'acord amb el que estableix l'article 14 de la Llei 39/2015, d'1 octubre, del procediment administratiu de les administracions públiques, qui està obligat a relacionar-se a través de mitjans electrònics amb les administracions públiques?:",
+      "respostes": {
+        "a": "Les persones físiques.",
+        "b": "Els qui representin a un interessat que no estigui obligat a relacionar-se electrònicament amb l'Administració.",
+        "c": "Els empleats de les Administracions Públiques per als tràmits i actuacions que realitzin amb les Administracions per a la gestió dels seus assumptes personals.",
+        "d": "Els qui exerceixin una activitat professional per a la qual es requereixi col·legiació obligatòria, per als tràmits i actuacions que realitzin amb les Administracions Públiques en exercici d'aquesta activitat professional."
+      },
+      "correcta": "d",
+      "tema": "Procediment administratiu i règim jurídic",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3683",
+          "numero": 26,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_b7f15362ce80",
+      "pregunta": "Les comunitats autònomes poden atribuir competències addicionals als municipis?",
+      "respostes": {
+        "a": "Sí, dins del marc constitucional i la legislació bàsica estatal.",
+        "b": "No, només l'Estat pot atribuir competències.",
+        "c": "Només quan hi ha transferència europea.",
+        "d": "Només per decret del Govern central."
+      },
+      "correcta": "a",
+      "tema": "Règim local",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3683",
+          "numero": 27,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_2166d46495c9",
+      "pregunta": "Què suposa el principi d'igualtat de tracte entre dones i homes que estableix la Llei orgànica 3/2007, de 22 de març, per a la igualtat efectiva de dones i homes?",
+      "respostes": {
+        "a": "L’absència de tota discriminació indirecta per raó de sexe, únicament.",
+        "b": "L’absència de tota discriminació, solament de tipus directa, per raó de sexe derivada de les condicions de treball, preferentment les retributives i les d’acomiadament.",
+        "c": "L’absència de tota discriminació, directa o indirecta, per raó de sexe, i, especialment, les derivades de la maternitat, l'assumpció d'obligacions familiars i l'estat civil.",
+        "d": "L’absència de tota discriminació, directa o indirecta, per raó de sexe, i, particularment, les derivades de l'accés a l'ocupació i la formació professional."
+      },
+      "correcta": "c",
+      "tema": "Igualtat i violència de gènere",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3683",
+          "numero": 28,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_1950957bca7e",
+      "pregunta": "Segons la Constitució Espanyola, els ciutadans tenen dret a accedir en condicions d'igualtat a les funcions i càrrecs públics:",
+      "respostes": {
+        "a": "Sense cap requisit.",
+        "b": "Amb els requisits que assenyalin els partits polítics.",
+        "c": "Amb els requisits que assenyalin les lleis.",
+        "d": "Amb els requisits que assenyalin els jutges."
+      },
+      "correcta": "c",
+      "tema": "Constitució Espanyola",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3683",
+          "numero": 29,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_a3a9ded9c038",
+      "pregunta": "La Llei 19/2013, de 9 de desembre, de transparència, accés a la informació pública i bon govern, NO té per objecte:",
+      "respostes": {
+        "a": "Garantir els drets digitals de l’activitat pública.",
+        "b": "Regular i garantir el dret d’accés a la informació relativa a aquesta activitat.",
+        "c": "Ampliar i reforçar la transparència de l’activitat pública.",
+        "d": "Establir les obligacions de bon govern que han de complir els responsables públics, així com les conseqüències derivades del seu incompliment."
+      },
+      "correcta": "a",
+      "tema": "Protecció de dades",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3683",
+          "numero": 30,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_9877eded35e6",
+      "pregunta": "Segons l’article 15 de la Llei 31/1995, de 8 de novembre, de prevenció de riscos laborals, el treball s’ha d’adaptar:",
+      "respostes": {
+        "a": "A la persona.",
+        "b": "A la capacitat econòmica de l’empresa.",
+        "c": "Exclusivament a les necessitats organitzatives de l’empresa.",
+        "d": "Als criteris de productivitat."
+      },
+      "correcta": "a",
+      "tema": "Prevenció de riscos laborals",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3683",
+          "numero": 31,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_a8644fd0dab1",
+      "pregunta": "D'acord amb l'article 5 de la Llei 39/2015, d'1 d'octubre, del procediment administratiu comú de les administracions públiques, no és necessari acreditar la representació:",
+      "respostes": {
+        "a": "Per a presentar un document.",
+        "b": "Per a renunciar a drets en nom d'una altra persona.",
+        "c": "Per a interposar un recurs administratiu.",
+        "d": "Per a desistir d'una acció administrativa."
+      },
+      "correcta": "a",
+      "tema": "Procediment administratiu i règim jurídic",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3683",
+          "numero": 32,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_0440cab3c7c3",
+      "pregunta": "Dels següents actes, quin d'ells és un acte d'instrucció?:",
+      "respostes": {
+        "a": "El desistiment.",
+        "b": "La resolució.",
+        "c": "El tràmit de prova.",
+        "d": "La caducitat."
+      },
+      "correcta": "c",
+      "tema": "Procediment administratiu i règim jurídic",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3683",
+          "numero": 34,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_bd4eee2c8409",
+      "pregunta": "Quina norma és la font primària del sistema de fonts del dret local a l'Estat espanyol?",
+      "respostes": {
+        "a": "Reial decret legislatiu 781/1986, de 18 d'abril, pel qual s'aprova el Text refós de la Llei reguladora de les hisendes locals, BOE núm. 100, de 24 d'abril de 1986.",
+        "b": "Constitució espanyola de 1978, articles 137 i 140, BOE núm. 311, de 29 de desembre de 1978.",
+        "c": "Llei Orgànica 2/1979, de 18 de desembre, de l'elecció del Congrés dels Diputats i del Senat, BOE núm. 307, de 19 de desembre de 1979.",
+        "d": "Llei 7/1985, de 2 d'abril, Reguladora de les bases del règim local, BOE núm. 79, de 3 d'abril de 1985."
+      },
+      "correcta": "b",
+      "tema": "Hisendes locals i pressuposts",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3683",
+          "numero": 35,
+          "es_reserva": false
+        },
+        {
+          "exam_id": "3697",
+          "numero": 12,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_fd245792c9f3",
+      "pregunta": "Les bases del règim local establertes per l'Estat:",
+      "respostes": {
+        "a": "Poden ser desenvolupades per les comunitats autònomes dins les seves competències.",
+        "b": "Només s'apliquen als municipis de més de 20.000 habitants.",
+        "c": "Són desenvolupades exclusivament pel Govern central.",
+        "d": "Substitueixen les ordenances fiscals."
+      },
+      "correcta": "a",
+      "tema": "Règim local",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3683",
+          "numero": 36,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_a34fe50e7d3d",
+      "pregunta": "Segons el sistema de fonts del dret local espanyol i balear, quin rang normatiu ocupen les ordenances municipals respecte a la Llei 20/2006, de 15 de desembre, municipal i de règim local de les Illes Balears?",
+      "respostes": {
+        "a": "Sota el principi de jerarquia, les ordenances municipals estan subordinades a la Llei 20/2006 i a la legislació bàsica de règim local.",
+        "b": "S'apliquen de manera supletòria respecte de les lleis estatals, però no de les autonòmiques.",
+        "c": "Les ordenances municipals prevalen sobre la Llei 20/2006 en virtut de l'autonomia local.",
+        "d": "Tenen el mateix rang normatiu i s'apliquen segons el principi de competència exclusiva."
+      },
+      "correcta": "a",
+      "tema": "Règim local",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3683",
+          "numero": 37,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_0c67a9384408",
+      "pregunta": "Segons la Llei 31/1995, de 8 de novembre, de prevenció de riscos laborals, els treballadors:",
+      "respostes": {
+        "a": "Podran modificar lliurement els sistemes de protecció.",
+        "b": "Podran desconnectar els dispositius d'emergència.",
+        "c": "Podran inutilitzar els dispositius de seguretat de les màquines.",
+        "d": "No han de posar fora de funcionament i utilitzar correctament els dispositius de seguretat existents."
+      },
+      "correcta": "d",
+      "tema": "Prevenció de riscos laborals",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3683",
+          "numero": 38,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_e1162f9de32f",
+      "pregunta": "D'acord amb l’article 2 de la llei 4/2022, de 28 de juny de consells insulars, respecte a les illes:",
+      "respostes": {
+        "a": "Poden plantejar conflictes en defensa de la seva autonomia en els termes de la Llei orgànica del Poder Judicial.",
+        "b": "No disposen de les potestats administratives pròpies de les administracions públiques territorials perquè no tenen personalitat jurídica pròpia.",
+        "c": "Poden plantejar conflictes en defensa de la seva autonomia en els termes de la Llei orgànica del Tribunal Constitucional.",
+        "d": "Són entitats locals sense personalitat jurídica pròpia."
+      },
+      "correcta": "c",
+      "tema": "Consells Insulars i Consell de Mallorca",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3683",
+          "numero": 39,
+          "es_reserva": false
+        },
+        {
+          "exam_id": "3697",
+          "numero": 71,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_4cf68775b837",
+      "pregunta": "Segons la Llei 19/2013, de 9 de desembre, de transparencia, accés a la infromació pública i bon govern, el Consell de Transparència i Bon Govern estarà compost pels següents òrgans:",
+      "respostes": {
+        "a": "La Comissió de Transparència i Bon Govern i el President del Consell de Transparència i Bon Govern que ho serà també de la seva Comissió.",
+        "b": "La Comissió de Transparència i Bon Govern i el President del Consell de Transparència i Bon Govern que ho serà també de la seva Comissió i deu consellers.",
+        "c": "La Comissió de Transparència i Bon Govern, el President del Consell de Transparència i Bon Govern que ho serà també de la seva Comissió i dotze consellers.",
+        "d": "La Comissió de Transparència i Bon Govern i el President del Consell de Transparència i Bon Govern que ho serà també de la seva Comissió i cinc consellers."
+      },
+      "correcta": "a",
+      "tema": "Transparència i bon govern",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3683",
+          "numero": 40,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_bc3ce691f7c4",
+      "pregunta": "En quin termini es pot interposar recurs contenciós administratiu contra la desestimació expressa del recurs d’alçada:",
+      "respostes": {
+        "a": "En el termini d’un mes, comptador a partir del dia següent al de rebre la notificació de la desestimació de l’esmentat recurs.",
+        "b": "En el termini de dos mesos, comptadors a partir del dia següent al de rebre la notificació de la desestimació de l’esmentat recurs.",
+        "c": "En el termini de tres mesos, comptadors a partir del dia següent al de rebre la notificació de la desestimació de l’esmentat recurs.",
+        "d": "En el termini d’un mes, comptador des del dia següent en que va ser dictada la desestimació del recurs."
+      },
+      "correcta": "b",
+      "tema": "Procediment administratiu i règim jurídic",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3683",
+          "numero": 41,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_c8351a5f764c",
+      "pregunta": "El Portal de la Transparència contindrà informació publicada d’acord amb les prescripcions tècniques que s’estableixin reglamentàriament i que s’hauran d’adequar als següents principis:",
+      "respostes": {
+        "a": "Reutilització.",
+        "b": "Interoperabilitat.",
+        "c": "Totes les respostes són correctes.",
+        "d": "Accessibilitat."
+      },
+      "correcta": "c",
+      "tema": "Transparència i bon govern",
+      "opcions_barajables": false,
+      "aparicions": [
+        {
+          "exam_id": "3683",
+          "numero": 42,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_f2135b2edcb0",
+      "pregunta": "En qualitat d’administracions públiques de caràcter territorial, d’acord amb l’article 1 de la Llei 7/1985, de 2 d’abril, de Bases de règim local, i dins l’àmbit de les seves competències corresponen en tot cas als municipis, a les províncies i a les illes",
+      "respostes": {
+        "a": "La potestat de programació i planificació.",
+        "b": "Totes les respostes són correctes.",
+        "c": "Les potestats tributària i financera.",
+        "d": "Les potestats reglamentàries i d’autoorganització."
+      },
+      "correcta": "b",
+      "tema": "Règim local",
+      "opcions_barajables": false,
+      "aparicions": [
+        {
+          "exam_id": "3683",
+          "numero": 43,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_0916262d74f5",
+      "pregunta": "De conformitat amb l'article 5 de la Llei 39/2015, d'1 d'octubre, amb qui s'han d'entendre les actuacions administratives quan l'interessat actua per mitjà de representant?",
+      "respostes": {
+        "a": "Amb el representant, excepte manifestació tàcita en contra de l'interessat.",
+        "b": "Indistintament amb qualsevol d'ells, a elecció de l'Administració.",
+        "c": "Amb l'interessat, excepte manifestació en contra.",
+        "d": "Amb el representant, excepte manifestació expressa en contra de l'interessat."
+      },
+      "correcta": "d",
+      "tema": "Procediment administratiu i règim jurídic",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3683",
+          "numero": 44,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_17a96f0dc317",
+      "pregunta": "Segons l'article 2 de la Llei 39/2015, d'1 d'octubre, quina de les següents afirmacions sobre la integració del sector públic institucional és INCORRECTA?",
+      "respostes": {
+        "a": "Les universitats públiques, que es regeixen per la seva normativa específica i, supletòriament, per aquesta Llei, s'hi integren en el sector públic institucional.",
+        "b": "Les universitats privades formen part d'aquest sector i es regeixen per la seva normativa específica.",
+        "c": "Els organismes públics i entitats de dret públic vinculats o dependents de les administracions públiques en formen part.",
+        "d": "Les entitats de dret privat vinculades o dependents de les administracions públiques, que estan subjectes al que disposen les normes d’aquesta Llei que s'hi refereixin específicament, i en tot cas, quan exerceixin potestats administratives."
+      },
+      "correcta": "b",
+      "tema": "Procediment administratiu i règim jurídic",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3683",
+          "numero": 45,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_3fa3d48622d9",
+      "pregunta": "Segons la Llei 39/2015, d’1 d'octubre, del procediment administratiu comú de les administracions públiques, indicau quina de les afirmacions següents és INCORRECTA :",
+      "respostes": {
+        "a": "El defecte de forma només determina l’anul·labilitat quan l’acte no tengui els requisits formals indispensables per assolir el seu fi o doni lloc a la indefensió dels interessats.",
+        "b": "Són anul·lables els actes de l’Administració que incorrin en qualsevol infracció de l’ordenament jurídic, fins i tot la desviació de poder.",
+        "c": "L’Administració pot convalidar els actes anul·lables, i reparar els vicis que presentin.",
+        "d": "La realització d’actuacions administratives fora del temps establert per a aquestes implica la nul·litat de l’acte."
+      },
+      "correcta": "d",
+      "tema": "Procediment administratiu i règim jurídic",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3683",
+          "numero": 47,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_cba014cbeb16",
+      "pregunta": "Són funcions del Parlament de les Illes Balears:",
+      "respostes": {
+        "a": "Aprovar i decidir transferències o delegacions de competències a favor dels consells insulars i d’altres ens locals de la comunitat autònoma.",
+        "b": "Interposar el recurs d’inconstitucionalitat davant el Tribunal Constitucional en els casos prevists a la legislació vigent.",
+        "c": "Totes les respostes són correctes.",
+        "d": "Sol·licitar al Govern l’adopció d’un projecte de llei."
+      },
+      "correcta": "c",
+      "tema": "Consells Insulars i Consell de Mallorca",
+      "opcions_barajables": false,
+      "aparicions": [
+        {
+          "exam_id": "3683",
+          "numero": 48,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_8af9159f3ae3",
+      "pregunta": "A la Constitució Espanyola es prohibeixen expressament:",
+      "respostes": {
+        "a": "Les associacions classificades i les de caràcter militar.",
+        "b": "Les associacions secretes i les de caràcter militar.",
+        "c": "Únicament les associacions secretes.",
+        "d": "Únicament les associacions de caràcter paramilitar."
+      },
+      "correcta": "b",
+      "tema": "Constitució Espanyola",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3683",
+          "numero": 49,
+          "es_reserva": false
+        },
+        {
+          "exam_id": "3697",
+          "numero": 58,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_252af648ffdb",
+      "pregunta": "En relació amb el Consell Assessor de Serveis Socials, regulat en l’article 13 dels Estatuts de l’IMAS, assenyaleu la resposta INCORRECTA:",
+      "respostes": {
+        "a": "Examina els projectes, plans i programes de l’IMAS quan ho sol·licita la Presidència.",
+        "b": "Es reuneix almenys una vegada l’any i la Presidència pot acordar-ne la reunió per iniciativa pròpia o a petició d’un mínim de cinc membres.",
+        "c": "Els seus vocals són nomenats i, si escau, cessats pel Consell Rector de l’IMAS.",
+        "d": "Pot formular propostes de millora a la Presidència o al Consell Rector quan aquests òrgans li ho requereixen."
+      },
+      "correcta": "c",
+      "tema": "IMAS",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3683",
+          "numero": 50,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_5970984544b7",
+      "pregunta": "Segons la Llei 31/1995, de 8 de novembre, de prevenció de riscos laborals, què s’haurà d’integrar en el sistema general de gestió de l’empresa?",
+      "respostes": {
+        "a": "La prevenció de riscos laborals.",
+        "b": "La planificació de les compres anuals d’equips de protecció individual per als treballadors.",
+        "c": "La prevenció dels incendis.",
+        "d": "La protecció contra incendis."
+      },
+      "correcta": "a",
+      "tema": "Prevenció de riscos laborals",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3683",
+          "numero": 51,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_05cc1660c639",
+      "pregunta": "D'acord amb la Llei 39/2015,d'1 d'octubre, del Procediment administratiu comú de les administracions públiques, si el recurrent qualifica erròniament el recurs?",
+      "respostes": {
+        "a": "Cal presentar sempre un recurs nou.",
+        "b": "Es dona un termini al recurrent per esmenar la qualificació del recurs.",
+        "c": "Es tramita si se’n dedueix el caràcter vertader.",
+        "d": "S’inadmet sempre."
+      },
+      "correcta": "c",
+      "tema": "Procediment administratiu i règim jurídic",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3683",
+          "numero": 52,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_6deb4bf9fb01",
+      "pregunta": "Segons l’article 179 TRLRHL, quan una transferència de crèdit afecta diferents grups de funció, qui ha d’aprovar-la?",
+      "respostes": {
+        "a": "La comissió de finances.",
+        "b": "El Ple de la corporació local a no ser que les baixes i les altes afectin a crèdits de personal.",
+        "c": "L’alcalde/ president de l’entitat local.",
+        "d": "L’interventor municipal."
+      },
+      "correcta": "b",
+      "tema": "Hisendes locals i pressuposts",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3683",
+          "numero": 53,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_cb1826c50c82",
+      "pregunta": "D’acord amb el que disposa l’article 14 de la Llei 31/1995, de 8 de novembre, de prevenció de riscos laborals, el dret dels treballadors a una protecció eficaç davant els riscos laborals implica:",
+      "respostes": {
+        "a": "Una obligació exclusiva dels serveis de prevenció.",
+        "b": "L’existència d’un deure correlatiu de l'empresari de protecció.",
+        "c": "Un dret condicionat a l’antiguitat de la plantilla.",
+        "d": "La responsabilitat exclusiva dels treballadors."
+      },
+      "correcta": "b",
+      "tema": "Prevenció de riscos laborals",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3683",
+          "numero": 54,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_2c96afb726a5",
+      "pregunta": "Quina de les següents afirmacions és correcta?",
+      "respostes": {
+        "a": "L'Assemblea de municipis és l'òrgan de representació dels municipis en les institucions de les Illes Balears.",
+        "b": "Els municipis estan representats directament pels seus alcaldes en el Parlament dels Illes Balears.",
+        "c": "No existeix cap òrgan per a representar als municipis davant les institucions autonòmiques",
+        "d": "La Federació d'Entitats Locals de les Illes Balears (FELIB) substitueix legalment a l'Assemblea de municipis com a òrgan de representació."
+      },
+      "correcta": "a",
+      "tema": "Règim local",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3683",
+          "numero": 55,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_4a99c67c53fa",
+      "pregunta": "Quan entra en vigor una ordenança municipal segons la Llei 7/1985, de 2 d'abril, reguladora de les bases del règim local?",
+      "respostes": {
+        "a": "Un any després de la seva aprovació.",
+        "b": "Immediatament després de l'aprovació pel Ple.",
+        "c": "Després de la seva publicació oficial al Butlletí Oficial corresponent i transcorreguts els terminis legals.",
+        "d": "Només després de l'aprovació del Govern autonòmic."
+      },
+      "correcta": "c",
+      "tema": "Règim local",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3683",
+          "numero": 56,
+          "es_reserva": false
+        },
+        {
+          "exam_id": "3697",
+          "numero": 8,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_9c0791c2f9c8",
+      "pregunta": "D’acord amb la Llei 39/2015, d’1 d’octubre, del procediment administratiu comú de les administracions publiques, els qui tenen capacitat d’obrar davant les administracions públiques, són titulars en les relacions amb aquestes, dels drets següents:",
+      "respostes": {
+        "a": "A l’accés als registres però no tenen accés a la informació pública i arxius, de conformitat amb les previsions de la Llei 19/2006, de 9 de desembre, de transparència, accés a la informació pública i bon govern.",
+        "b": "A l’accés a la informació pública però no tenen accés als registres i arxius, de conformitat amb les previsions de la Llei 19/2009, de 9 de desembre, de transparència, accés a la informació pública i bon govern.",
+        "c": "A l’accés a la informació pública, arxius i registres, d’acord amb les previsions de la Llei 19/2013, de 9 de desembre, de transparència, accés a la informació pública i bon govern, i de la resta de l’ordenament jurídic.",
+        "d": "A l’accés als arxius i registres, d’acord amb les previsions de la Llei 19/2019, d’1 de gener, de transparència, accés a la informació pública i bon govern, i de la resta de l’ordenament jurídic."
+      },
+      "correcta": "c",
+      "tema": "Transparència i bon govern",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3683",
+          "numero": 57,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_88ea699c4699",
+      "pregunta": "Quina d'aquestes afirmacions NO CORRESPON a la naturalesa dels consells insulars?",
+      "respostes": {
+        "a": "Els consells insulars són les institucions de govern de cadascuna de les illes.",
+        "b": "Els consells insulars exerceixen el govern, l’administració i la representació de les illes de Mallorca, Menorca, Eivissa i Formentera, com també de les illes menors adjacents.",
+        "c": "Els consells insulars són institucions de la comunitat autònoma de les Illes Balears.",
+        "d": "Els consells insulars són ens instrumentals de la comunitat autònoma de les Illes Balears."
+      },
+      "correcta": "d",
+      "tema": "Consells Insulars i Consell de Mallorca",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3683",
+          "numero": 58,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_e171a1df8e7e",
+      "pregunta": "El títol II Bon govern de la Llei 19/2013, de 9 de desembre, de transparència, accés a la informació pública i bon govern, serà aplicable als alts càrrecs o assimilats que, d’acord amb la normativa autonòmica o local, tinguin tal consideració, inclosos els membres de les Juntes de Govern de les Entitats Locals, i adequaran la seva activitat als principis generals següents:",
+      "respostes": {
+        "a": "Actuaran amb transparència en la gestió dels assumptes públics, d’acord amb els principis d’eficàcia, economia i eficiència i amb l’objectiu de satisfer l’interès general.",
+        "b": "Exerciran les seves funcions amb dedicació al servei públic, abstenint-se de qualsevol conducta contrària a aquests principis.",
+        "c": "Totes les respostes són correctes.",
+        "d": "Asseguraran un tracte igual i sense discriminacions de cap tipus en l’exercici de les seves funcions."
+      },
+      "correcta": "c",
+      "tema": "Transparència i bon govern",
+      "opcions_barajables": false,
+      "aparicions": [
+        {
+          "exam_id": "3683",
+          "numero": 59,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_b894c18bb803",
+      "pregunta": "Quina característica diferencia als impostos locals obligatoris dels potestatius en la Llei Reguladora de les Hisendes Locals (RDL 2/2004)?",
+      "respostes": {
+        "a": "Els potestatius tenen rang superior per derivar directament de la Constitució espanyola.",
+        "b": "Els obligatoris sols s'apliquen en municipis de més de 20.000 habitants.",
+        "c": "Els obligatoris han d'implantar-se en tots els municipis; els potestatius depenen d'acord plenari municipal.",
+        "d": "Els obligatoris requereixen autorització prèvia del Govern; els potestatius no."
+      },
+      "correcta": "c",
+      "tema": "Hisendes locals i pressuposts",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3683",
+          "numero": 60,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_02bf2ff1179c",
+      "pregunta": "D’acord amb l’Estatut d’Autonomia de les Illes Balears, en quins valors fonamenta la Comunitat Autònoma de les Illes Balears el dret a l’autogovern?",
+      "respostes": {
+        "a": "En els valors de justícia i la igualtat.",
+        "b": "En els valors de la pau i els drets humans.",
+        "c": "Totes les respostes són correctes.",
+        "d": "En els valors del respecte a la dignitat humana i la llibertat."
+      },
+      "correcta": "c",
+      "tema": "Estatut d'Autonomia de les Illes Balears",
+      "opcions_barajables": false,
+      "aparicions": [
+        {
+          "exam_id": "3683",
+          "numero": 62,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_314b20b58180",
+      "pregunta": "Senyala la resposta INCORRECTA:",
+      "respostes": {
+        "a": "Contra les disposicions administratives de caràcter general es pot interposar recurs en via administrativa.",
+        "b": "Les lleis poden substituir el recurs d’alçada, en supòsits o àmbits sectorials determinats, i quan la seva especificitat ho justifiqui, per altres procediments d’impugnació, reclamació, conciliació, mediació i arbitratge, davant òrgans col·legiats o comissions específiques no sotmeses a instruccions jeràrquiques, amb respecte als principis, les garanties i els terminis que la present Llei reconeix a les persones i als interessats en tot procediment administratiu.",
+        "c": "Les reclamacions economicoadministratives s’han d’ajustar als procediments que estableix la seva legislació específica.",
+        "d": "Els recursos contra un acte administratiu que es fonamenten únicament en la nul·litat d’alguna disposició administrativa de caràcter general es poden interposar directament davant l’òrgan que va dictar la disposició esmentada."
+      },
+      "correcta": "a",
+      "tema": "Procediment administratiu i règim jurídic",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3683",
+          "numero": 63,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_2ea9b9c83352",
+      "pregunta": "D'acord amb la Llei orgànica 3/2007, de 22 de març, per a la igualtat efectiva de dones i homes, qualsevol tracte desfavorable a les dones relacionat amb l'embaràs o la maternitat constitueix:",
+      "respostes": {
+        "a": "Discriminació indirecta per raó de sexe.",
+        "b": "Violència de gènere.",
+        "c": "Assetjament sexual.",
+        "d": "Discriminació directa per raó de sexe."
+      },
+      "correcta": "d",
+      "tema": "Igualtat i violència de gènere",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3683",
+          "numero": 64,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_b3542d48d109",
+      "pregunta": "Segons l’article 180 TRLRHL, una restricció a les transferències de crèdit és que no es poden minorar certs crèdits que ja hagin estat augmentats mitjançant suplement o transferència, excepte quan:",
+      "respostes": {
+        "a": "Siguin inferiors a 1.000 €.",
+        "b": "S’incrementin durant la pròrroga pressupostària.",
+        "c": "Tinguin finançament europeu.",
+        "d": "Afecten despeses de personal."
+      },
+      "correcta": "d",
+      "tema": "Hisendes locals i pressuposts",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3683",
+          "numero": 65,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_33933626a2c3",
+      "pregunta": "Dels següents modes de terminació del procediment administrtiu, quin d'ells és terminació convencional?",
+      "respostes": {
+        "a": "Pactes.",
+        "b": "Acords.",
+        "c": "Convenis.",
+        "d": "Totes ho són."
+      },
+      "correcta": "d",
+      "tema": "Procediment administratiu i règim jurídic",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3683",
+          "numero": 66,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_75321d717b40",
+      "pregunta": "Segons la Llei 39/2015, d’1 d'octubre, del procediment administratiu comú de les administracions públiques, s'entén per inici del procediment a conseqüència d'ordre superior:",
+      "respostes": {
+        "a": "L'acte pel qual qualsevol persona, en compliment o no d'una obligació legal, posa en coneixement d'un òrgan administratiu l'existència d'un determinat fet que pogués justificar la iniciació d'ofici d'un procediment administratiu.",
+        "b": "L'ordre emesa per un òrgan administratiu superior jeràrquic del competent per a la iniciació del procediment.",
+        "c": "L'actuació derivada del coneixement directe o indirecte de les circumstàncies, conductes o fets objecte del procediment per l'òrgan que té atribuïda la competència d'iniciació.",
+        "d": "La proposta d'iniciació del procediment formulada per qualsevol òrgan administratiu que no té competència per a iniciar el mateix i que ha tingut coneixement de les circumstàncies, conductes o fets objecte del procediment."
+      },
+      "correcta": "b",
+      "tema": "Procediment administratiu i règim jurídic",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3683",
+          "numero": 67,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_b4d942d5f828",
+      "pregunta": "Segons la Constitució espanyola, les reunions en llocs de trànsit públic hauran de ser:",
+      "respostes": {
+        "a": "Autoritzades prèviament per l'autoritat.",
+        "b": "Comunicades prèviament a l'autoritat.",
+        "c": "Únicament vigilades pels cossos de seguretat de l'Estat.",
+        "d": "Consentides per resolució judicial."
+      },
+      "correcta": "b",
+      "tema": "Constitució Espanyola",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3683",
+          "numero": 68,
+          "es_reserva": false
+        },
+        {
+          "exam_id": "3697",
+          "numero": 65,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_61f167fc5148",
+      "pregunta": "D'acord amb la Llei orgànica 3/2007, de 22 de març, per a la igualtat efectiva de dones i homes, els cursos de formació sobre la igualtat de tracte i oportunitats entre dones i homes i sobre prevenció de la violència de gènere es dirigiran:",
+      "respostes": {
+        "a": "Exclusivament al personal de les administracions públiques i dels organismes públics vinculats o dependents de les administracions públiques que s'han reincorporat al servei actiu procedents del permís de maternitat o paternitat.",
+        "b": "Només al personal de les administracions públiques i dels organismes públics vinculats o dependents de les administracions públiques que hagin reingressat al servei actiu procedents de la situació d'excedència per guarda legal i atenció a persones majors dependents o persones amb discapacitat.",
+        "c": "Únicament al personal de les administracions públiques i dels organismes públics vinculats o dependents de les administracions públiques que s'han reincorporat al servei actiu, independentment de la situació administrativa de la qual provenen.",
+        "d": "A tot el personal de les administracions públiques i dels organismes públics vinculats o dependents de les administracions públiques."
+      },
+      "correcta": "d",
+      "tema": "Igualtat i violència de gènere",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3683",
+          "numero": 69,
+          "es_reserva": false
+        },
+        {
+          "exam_id": "3697",
+          "numero": 62,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_e1eb5162b12b",
+      "pregunta": "L’article 23 de la Llei 39/2015, d’1 d’octubre, del procediment administratiu comú de les administracions públiques, determina que contra l’acord que resolgui sobre l’ampliació de terminis per resoldre i notificar:",
+      "respostes": {
+        "a": "Es pot interposar un recurs d’alçada.",
+        "b": "Es pot interposar un recurs contenciós administratiu.",
+        "c": "Es pot interposar un recurs de reposició.",
+        "d": "No es pot interposar cap recurs."
+      },
+      "correcta": "d",
+      "tema": "Procediment administratiu i règim jurídic",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3683",
+          "numero": 70,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_d75d97df66b5",
+      "pregunta": "Què passa si un ciutadà considera que una ordenança fiscal o reglament de l'Ajuntament vulnera directament una llei estatal o autonòmica?",
+      "respostes": {
+        "a": "Pot recórrer el reglament directament davant els tribunals de la jurisdicció contenciosa administrativa.",
+        "b": "Ha d'interposar un recurs d'alçada davant la Conselleria de Presidència del Govern Balear.",
+        "c": "Pot interposar recurs de reposició davant el Ple, i la decisió d'aquest és inapel·lable.",
+        "d": "Els reglaments locals no poden ser controlats pels jutges comuns, només pel Tribunal Constitucional."
+      },
+      "correcta": "a",
+      "tema": "Hisendes locals i pressuposts",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3683",
+          "numero": 71,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_5a17876ff035",
+      "pregunta": "Les lleis del Parlament de les Illes Balears:",
+      "respostes": {
+        "a": "Són promulgades en nom del rei pel president de la Comunitat Autònoma, el qual n’ordena la publicació en el Butlletí Oficial de les Illes Balears, en el termini dels quinze dies següents d’haver-se aprovat.",
+        "b": "Són promulgades en nom del rei pel president de la Comunitat Autònoma, el qual n’ordena la publicació en el Butlletí Oficial de l’Estat, en el termini dels quinze dies següents d’haver-se aprovat.",
+        "c": "Són promulgades en nom del rei pel president de la Comunitat Autònoma, el qual n’ordena la publicació en el Butlletí Oficial de les Illes Balears, en el termini dels vint dies següents d’haver-se aprovat.",
+        "d": "Són promulgades en nom del rei pel president del Parlament, el qual n’ordena la publicació en el Butlletí Oficial de les Illes Balears, en el termini dels quinze dies següents d’haver-se aprovat."
+      },
+      "correcta": "a",
+      "tema": "Estatut d'Autonomia de les Illes Balears",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3683",
+          "numero": 73,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_a5fbfbc1b7b4",
+      "pregunta": "Els recursos de l’Entitat local es destinaran a:",
+      "respostes": {
+        "a": "A satisfer el conjunt de les seves respectives obligacions, llevat d’ingressos específics afectats a fins determinats.",
+        "b": "Únicament al pagament d’obligacions corrents.",
+        "c": "Només al pagament de deutes anteriors.",
+        "d": "Només a inversions de capital."
+      },
+      "correcta": "a",
+      "tema": "Règim local",
+      "opcions_barajables": false,
+      "aparicions": [
+        {
+          "exam_id": "3683",
+          "numero": 76,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_6338520608ee",
+      "pregunta": "En relació amb la naturalesa dels consells insulars. Assenyali la resposta INCORRECTA:",
+      "respostes": {
+        "a": "Són institucions de la comunitat autònoma de les Illes Balears.",
+        "b": "Els consells insulars exerceixen el govern, l’administració i la representació de les illes de Mallorca, Menorca, Eivissa i Formentera, com també de les illes menors adjacents.",
+        "c": "Són institucions de govern de cadascuna de les illes que no formen part de les institucions de la comunitat autònoma de les Illes Balears.",
+        "d": "Els consells són les institucions de govern de cadascuna de les illes."
+      },
+      "correcta": "c",
+      "tema": "Consells Insulars i Consell de Mallorca",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3683",
+          "numero": 77,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_8409411836ad",
+      "pregunta": "Té capacitat la Junta de Govern Local d'un ajuntament per a aprovar inicialment o de forma definitiva les ordenances locals?",
+      "respostes": {
+        "a": "Només en el cas de les ordenances fiscals urgents.",
+        "b": "Sí, té la competència exclusiva d'aprovació definitiva.",
+        "c": "Sí, per delegació expressa del batle.",
+        "d": "No, l'aprovació de les ordenances i dels reglaments és una competència indelegable del Ple de la corporació."
+      },
+      "correcta": "d",
+      "tema": "Règim local",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3683",
+          "numero": 79,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_89fa0371e8d0",
+      "pregunta": "A quines entitats s’aplica el Reial Decret 500/1990, de 20 d'abril, pel qual es desenvolupa el capítol primer del títol sisè de la Llei 39/1988, de 28 de desembre, Reguladora de les hisendes locals, en matèria de pressupostos?",
+      "respostes": {
+        "a": "Només als Ajuntaments de capital de província.",
+        "b": "Només a les comunitats autònomes.",
+        "c": "A les Entitats locals, els seus organismes autònoms dependents, i societats mercantils el capital de les quals pertanyi totalment o majoritàriament a l’Entitat local.",
+        "d": "A les entitats privades col·laboradores amb les entitats locals."
+      },
+      "correcta": "c",
+      "tema": "Hisendes locals i pressuposts",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3683",
+          "numero": 80,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_55b8b239eeea",
+      "pregunta": "El principi d'universalitat implica que:",
+      "respostes": {
+        "a": "Hi ha d'haver diversos pressuposts independents.",
+        "b": "El pressupost s'ha d'aprovar anualment.",
+        "c": "S'han d'incloure tots els ingressos i les despeses de l'entitat.",
+        "d": "Les despeses poden superar els ingressos."
+      },
+      "correcta": "c",
+      "tema": "Hisendes locals i pressuposts",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3683",
+          "numero": 81,
+          "es_reserva": false
+        },
+        {
+          "exam_id": "3697",
+          "numero": 76,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_522682d7326e",
+      "pregunta": "Quin dels següents drets digitals està reconegut literalment en l'article 13 de la Llei 39/2015, d'1 d'octubre, del procediment adminstratiu comu de les administración publiques?",
+      "respostes": {
+        "a": "A l'exempció del pagament de taxes per a la tramitació de qualsevol procediment electrònic.",
+        "b": "A l'anul·lació automàtica dels actes administratius per silenci administratiu negatiu.",
+        "c": "A la lliure elecció de l'empleat públic que resoldrà el seu procediment.",
+        "d": "A l'obtenció i utilització dels mitjans d'identificació i signatura electrònica contemplats en aquesta Llei."
+      },
+      "correcta": "d",
+      "tema": "Protecció de dades",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3683",
+          "numero": 82,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_fecde7150b9e",
+      "pregunta": "D'acord amb la Llei 39/2015, d'1 d'octubre, del procediment adminstratiu comu de les administración publiques, el termini per interposar el recurs d’alçada si l’acte no és exprés:",
+      "respostes": {
+        "a": "És d'un mes des de la publicació de l'acte.",
+        "b": "És de dos mesos.",
+        "c": "En qualsevol moment a partir de l’endemà del dia en què, d’acord amb la seva normativa específica, es produeixin els efectes del silenci administratiu.",
+        "d": "És de tres mesos."
+      },
+      "correcta": "c",
+      "tema": "Procediment administratiu i règim jurídic",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3683",
+          "numero": 83,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_7c3a32ebad20",
+      "pregunta": "Segons la Llei 31/1995, de 8 de novembre, de prevenció de riscos laborals per qualificar un risc des del punt de vista de la gravetat, s’han de valorar conjuntament:",
+      "respostes": {
+        "a": "La probabilitat que es produeixin conseqüències greus per la salut de les persones treballadores afectades i la impossibilitat de prevenir-lo.",
+        "b": "La certesa que es produeixi el dany i la impossibilitat de recuperació de la persona que sofreix el dany.",
+        "c": "La probabilitat que es produeixi el dany i la severitat d’aquest.",
+        "d": "La quantitat de treballadors afectats i les implicacions en la salut de les persones treballadores afectades."
+      },
+      "correcta": "c",
+      "tema": "Prevenció de riscos laborals",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3683",
+          "numero": 84,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_a2556179b686",
+      "pregunta": "De conformitat amb l’article 3.1 de la llei 4/2022, de 28 de juny, de consells insulars, integren els consells insulars:",
+      "respostes": {
+        "a": "Els diputats triats pel Parlament a les illes de Mallorca, Menorca i Eivissa i Formentera.",
+        "b": "Els consellers triats per cadascuna de les illes de Mallorca, Menorca, Eivissa i Formentera, en els termes que assenyalen l'Estatut d'autonomia i la legislació electoral dels consells insulars.",
+        "c": "Els diputats triats pel Parlament a les illes de Mallorca, Menorca i Eivissa. El consell insular de Formentera estarà integrat pels diputats electes en les eleccions municipals que tenen lloc en aquesta illa.",
+        "d": "Els consellers triats per cadascuna de les illes de Mallorca, Menorca i Eivissa, en els termes que assenyalen l'Estatut d'autonomia i la legislació electoral dels consells insulars. El Consell Insular de Formentera estarà integrat pels candidats electes en les eleccions municipals que tenen lloc en aquesta illa, que passen a ser automàticament consellers d'aquest Consell."
+      },
+      "correcta": "d",
+      "tema": "Consells Insulars i Consell de Mallorca",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3683",
+          "numero": 85,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_9483069d4ff7",
+      "pregunta": "Segons la Llei de Consells Insulars posen fi a la via administrativa els actes següents: (assenyala la resposta INCORRECTA)",
+      "respostes": {
+        "a": "Els actes dictats pels consellers executius.",
+        "b": "Els que resolguin recursos d'alçada.",
+        "c": "Els del president.",
+        "d": "Els del ple i de les comissions regulades a l'article 18 d'aquesta llei."
+      },
+      "correcta": "a",
+      "tema": "Consells Insulars i Consell de Mallorca",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3683",
+          "numero": 86,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_916e35ee176f",
+      "pregunta": "D’acord amb la Llei orgànica 3/2007, de 22 de març, per a la igualtat efectiva de dones i homes, els poders públics procuraran atendre al principi de presència equilibrada de dones i homes en els nomenaments i designacions dels càrrecs de responsabilitat que els corresponguin?",
+      "respostes": {
+        "a": "No, és suficient que s’adeqüin al principi d’igualtat de tracte.",
+        "b": "No, s’han d’adequar, principalment, al principi de no segregació laboral amb l’objectiu de fomentar l’eliminació de les diferències retributives entre les dones i els homes.",
+        "c": "No, han de complir, de forma preferent, el principi de no segregació per raó de sexe.",
+        "d": "Sí."
+      },
+      "correcta": "d",
+      "tema": "Igualtat i violència de gènere",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3683",
+          "numero": 87,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_d9d7302f2f4f",
+      "pregunta": "La Llei orgànica 3/2007, de 22 de març, per a la igualtat efectiva de dones i homes disposa que qualsevol comportament realitzat en funció del sexe d’una persona, amb el propòsit o l’efecte d’atemptar contra la seva dignitat, i de crear un entorn intimidatori, degradant o ofensiu, es considera:",
+      "respostes": {
+        "a": "Assetjament sexual.",
+        "b": "Discriminació indirecta per raó de sexe.",
+        "c": "Assetjament per raó de sexe.",
+        "d": "Discriminació directa per raó de sexe."
+      },
+      "correcta": "c",
+      "tema": "Igualtat i violència de gènere",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3683",
+          "numero": 88,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_b979511aadab",
+      "pregunta": "Quina és la naturalesa jurídica i el valor de compliment d'un ban dictat per un alcalde/essa?",
+      "respostes": {
+        "a": "Té rang de llei local i pot derogar ordenances anteriors.",
+        "b": "És una manifestació de la potestat reglamentària que serveix per a innovar l'ordenament jurídic lliurement.",
+        "c": "És un acte dictat en l'àmbit de les seves competències ordinàries o d'emergència, obligatori per als ciutadans, però no pot contradir les lleis ni les ordenances del Ple.",
+        "d": "No té cap caràcter obligatori, és merament informatiu."
+      },
+      "correcta": "c",
+      "tema": "Règim local",
+      "opcions_barajables": false,
+      "aparicions": [
+        {
+          "exam_id": "3683",
+          "numero": 89,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_21bb21ffb43f",
+      "pregunta": "Les disposicions del Títol I de Transparència de l’activitat pública de la Llei 19/2013, de 9 de desembre, de transparència, accés a la informació pública i bon govern, s’apliquen a:",
+      "respostes": {
+        "a": "L’Administració General de l’Estat.",
+        "b": "Totes les respostes són correctes.",
+        "c": "Les entitats que integren l’Administració Local.",
+        "d": "Les administracions de les comunitats autònomes i de les ciutats de Ceuta i Melilla."
+      },
+      "correcta": "b",
+      "tema": "Transparència i bon govern",
+      "opcions_barajables": false,
+      "aparicions": [
+        {
+          "exam_id": "3683",
+          "numero": 90,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_699ccb1a26dd",
+      "pregunta": "Quina norma aprova l’estructura pressupostària de les entitats locals a l’Estat espanyol?",
+      "respostes": {
+        "a": "Llei 17/2023, de 22 de desembre (només per comunitats autònomes).",
+        "b": "Ordre EHA/3565/2008, de 3 de desembre.",
+        "c": "Llei 39/1988, de 28 de desembre.",
+        "d": "Real Decret 500/1990, de 20 d’abril."
+      },
+      "correcta": "b",
+      "tema": "Hisendes locals i pressuposts",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3697",
+          "numero": 1,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_78a5f31d2efc",
+      "pregunta": "Quins són els valors superiors de l'ordenament jurídic que es propugnen a la Constitució Espanyola de 1978:",
+      "respostes": {
+        "a": "La llibertat, la democràcia, la igualtat i la justícia.",
+        "b": "La democràcia, la justícia, la igualtat i el pluralisme polític.",
+        "c": "La llibertat, la justícia, la igualtat i el pluralisme polític.",
+        "d": "La democràcia, la justícia, la igualtat, la llibertat i la participació política."
+      },
+      "correcta": "c",
+      "tema": "Constitució Espanyola",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3697",
+          "numero": 2,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_b630ff673f38",
+      "pregunta": "La promoció interna vertical del personal funcionari de carrera, segons el text refós de la Llei de l'Estatut bàsic de l'empleat públic consisteix en:",
+      "respostes": {
+        "a": "L'accés a cossos o escales de diferents Subgrups professionals, d'acord al que disposa l'article 18.",
+        "b": "L'ascens des de un cos o escala d'un Subgrup, o Grup de classificació professional en el supòsit que aquest no tingui subgrup, a un altre superior, d'acord amb el que s'estableix a l'article 18.",
+        "c": "L'accés a cossos o escales del mateix Subgrup professional.",
+        "d": "Totes les anteriors són correctes."
+      },
+      "correcta": "b",
+      "tema": "Funció pública i empleats públics",
+      "opcions_barajables": false,
+      "aparicions": [
+        {
+          "exam_id": "3697",
+          "numero": 3,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_519fcdcb4851",
+      "pregunta": "Quina administració estableix les regles bàsiques i programes mínims per a la selecció dels funcionaris locals, excepte els d’habilitació nacional, conforme a la Llei 7/1985, de 2 d'abril, Reguladora de les bases de règim local?",
+      "respostes": {
+        "a": "El Ministeri de Política Territorial a proposta de la Federació Espanyola de Municipis i Províncies.",
+        "b": "L'Administració de l'Estat de manera reglamentària.",
+        "c": "La comunitat autònoma a la qual pertany l'entitat local.",
+        "d": "La mateixa corporació local mitjançant les seves pròpies ordenances."
+      },
+      "correcta": "b",
+      "tema": "Règim local",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3697",
+          "numero": 4,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_12be6b6a555c",
+      "pregunta": "Les deduccions de retribucions d'acord al text refós de la Llei de l'Estatut bàsic de l'empleat públic:",
+      "respostes": {
+        "a": "No són d'aplicació en el cas de l'exercici del dret de vaga.",
+        "b": "Són d'aplicació en el cas de l'exercici del dret de vaga sense que la deducció d'havers que s'efectuï tingui caràcter de sanció, ni afecti el règim respectiu de les seves prestacions socials.",
+        "c": "Són d'aplicació en el cas de l'exercici del dret de vaga i tenen caràcter de sanció.",
+        "d": "Totes les anteriors són correctes."
+      },
+      "correcta": "b",
+      "tema": "Funció pública i empleats públics",
+      "opcions_barajables": false,
+      "aparicions": [
+        {
+          "exam_id": "3697",
+          "numero": 5,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_72407614805f",
+      "pregunta": "Com defineix la Llei 31/1995, de 8 de novembre, de prevenció de riscos laborals un “risc laboral greu i imminent”?",
+      "respostes": {
+        "a": "Aquell risc en el treball que únicament pugui suposar la mort de les persones treballadores de forma immediata.",
+        "b": "Aquell risc que és molt probable que es materialitzi en un accident laboral greu a llarg termini.",
+        "c": "Aquell risc que és probable que es materialitzi en un futur i que suposa certament una malaltia per al treballador.",
+        "d": "Aquell que és probable racionalment que es materialitzi en un futur immediat i pugui suposar un dany greu per a la salut dels treballadors."
+      },
+      "correcta": "d",
+      "tema": "Prevenció de riscos laborals",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3697",
+          "numero": 7,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_b34ffd97f5da",
+      "pregunta": "Quin dels documents següents forma part del pressupost?",
+      "respostes": {
+        "a": "Les bases d'execució.",
+        "b": "El reglament orgànic municipal.",
+        "c": "L'inventari de béns.",
+        "d": "El padró municipal."
+      },
+      "correcta": "a",
+      "tema": "Règim local",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3697",
+          "numero": 9,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_189b818bebfa",
+      "pregunta": "L'Observatori Estatal de Violència sobre la Dona ha d'elaborar anualment un informe sobre l'evolució de la violència exercida sobre la dona, en el qual es determinen els tipus penals que s'han aplicat i l'efectivitat de les mesures acordades per a la protecció de les víctimes, que ha de remetre a:",
+      "respostes": {
+        "a": "El Govern espanyol i els respectius governs de les comunitats autònomes.",
+        "b": "La Comissió Interministerial d'Igualtat entre Dones i Homes.",
+        "c": "La Delegació del Govern contra la Violència de Gènere.",
+        "d": "La persona que ocupa la cartera del Ministeri d'Igualtat."
+      },
+      "correcta": "a",
+      "tema": "Igualtat i violència de gènere",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3697",
+          "numero": 10,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_ff8e559cf93c",
+      "pregunta": "Segons l’article 14 de la Llei 31/1995, de 8 de novembre, de prevenció de riscos laborals, tots els treballadors tenen dret a:",
+      "respostes": {
+        "a": "Una protecció eficaç en matèria de seguretat i salut en el treball.",
+        "b": "Una protecció eficaç únicament en matèria de seguretat.",
+        "c": "Una prevenció total en el seu treball i fora d’ell.",
+        "d": "Cap de les respostes anteriors és correcta."
+      },
+      "correcta": "a",
+      "tema": "Prevenció de riscos laborals",
+      "opcions_barajables": false,
+      "aparicions": [
+        {
+          "exam_id": "3697",
+          "numero": 13,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_d67751ae76ba",
+      "pregunta": "Per mort d'un familiar dins del segon grau de consanguinitat o afinitat, quan el succés sigui en una localitat diferent a la que viu el funcionari, aquest tindrà un permís de:",
+      "respostes": {
+        "a": "5 dies hàbils.",
+        "b": "3 dies naturals.",
+        "c": "4 dies hàbils.",
+        "d": "2 dies hàbils."
+      },
+      "correcta": "c",
+      "tema": "Funció pública i empleats públics",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3697",
+          "numero": 14,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_1efc5f9a87a2",
+      "pregunta": "D’acord amb l’article 16 de la Llei 31/1995, de 8 de novembre, de prevenció de riscos laborals, quins són els instruments essencials per a la gestió i aplicació del pla de prevenció de riscos?",
+      "respostes": {
+        "a": "L’avaluació de riscos laborals i la planificació de l’activitat preventiva.",
+        "b": "Els anàlisi dels aspectes que generen riscos en temes de seguretat i ergonomia en el treball.",
+        "c": "L’avaluació de riscos laborals i la planificació de la vigilància de la salut dels treballadors.",
+        "d": "L’avaluació de riscos laborals urgents i la planificació de la formació en prevenció del personal."
+      },
+      "correcta": "a",
+      "tema": "Prevenció de riscos laborals",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3697",
+          "numero": 15,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_8b7e0f73f1e8",
+      "pregunta": "Quin és el requisit d'edat per participar en els processos selectius segons l'article 56.1.c) del TREBEP?",
+      "respostes": {
+        "a": "Tenir complits setze anys i no excedir, si escau, l'edat màxima de jubilació forçosa; només per llei podrà establir-se una altra edat màxima, diferent de la de jubilació forçosa, per a l'accés a l'ocupació pública.",
+        "b": "Tenir complits divuit anys, sense que pugui establir-se cap edat màxima diferent de la de jubilació forçosa.",
+        "c": "Tenir complits setze anys i no excedir l'edat màxima que cada Administració determini reglamentàriament per a l'accés.",
+        "d": "Tenir complits divuit anys i no excedir l'edat màxima que fixi la convocatòria en atenció a la naturalesa de les funcions."
+      },
+      "correcta": "a",
+      "tema": "Funció pública i empleats públics",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3697",
+          "numero": 16,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_d832725ecac3",
+      "pregunta": "Segons l’article 2 de la Llei 4/2022, de 28 de juny, de consells insulars, quina afirmació descriu correctament la naturalesa d’aquestes institucions?",
+      "respostes": {
+        "a": "Són institucions de govern insular a les quals correspon exercir la potestat legislativa autonòmica en les matèries pròpies.",
+        "b": "Són òrgans territorials del Govern autonòmic, que els encomana l’administració de cada illa.",
+        "c": "Són institucions de govern insular i també autonòmiques, amb participació en les potestats normativa i executiva de la comunitat autònoma.",
+        "d": "Són entitats locals la participació institucional de les quals en la comunitat autònoma es limita a funcions consultives."
+      },
+      "correcta": "c",
+      "tema": "Consells Insulars i Consell de Mallorca",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3697",
+          "numero": 17,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_158e912b521c",
+      "pregunta": "Segons l’article 8 de l’Estatut d’autonomia de les Illes Balears, l’organització territorial de la comunitat autònoma serà regulada:",
+      "respostes": {
+        "a": "En el marc de la legislació no bàsica de l’Estat, per llei del Parlament de les Illes Balears, d’acord amb aquest Estatut i amb els principis d’eficàcia, jerarquia, descentralització, desconcentració, delegació i coordinació entre els organismes administratius i d’autonomia en els àmbits respectius.",
+        "b": "En el marc de la legislació bàsica de l’Estat, per llei del Parlament de l’Estat, d’acord amb aquest Estatut i amb els principis d’eficàcia, jerarquia, descentralització, desconcentració, delegació i coordinació entre els organismes administratius i d’autonomia en els àmbits respectius.",
+        "c": "En el marc de la legislació bàsica de l’Estat, per llei del Parlament de les Illes Balears, d’acord amb aquest Estatut i amb els principis d’eficàcia, jerarquia, descentralització, desconcentració, delegació i coordinació entre els organismes administratius i d’autonomia en els àmbits respectius.",
+        "d": "En el marc de la legislació bàsica de l’Estat, per llei del Parlament de les Illes Balears, d’acord amb aquest Estatut i amb els principis d’eficàcia, jerarquia, centralització, desconcentració, delegació i coordinació entre els organismes administratius i d’autonomia en els àmbits respectius."
+      },
+      "correcta": "c",
+      "tema": "Estatut d'Autonomia de les Illes Balears",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3697",
+          "numero": 19,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_413a926cd499",
+      "pregunta": "La Llei 31/1995, de 8 de novembre, de prevenció de riscos laborals indica que és un dels principis de l’acció preventiva:",
+      "respostes": {
+        "a": "Tenir en compte l’evolució de la tècnica.",
+        "b": "Evitar els riscos.",
+        "c": "Combatre els riscos en origen.",
+        "d": "Totes les respostes anteriors són correctes."
+      },
+      "correcta": "d",
+      "tema": "Prevenció de riscos laborals",
+      "opcions_barajables": false,
+      "aparicions": [
+        {
+          "exam_id": "3697",
+          "numero": 21,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_5be7309a76ba",
+      "pregunta": "Segons el que disposa la Llei 39/2015, d'1 d'octubre, en tot cas estaran obligats a relacionar-se a través de mitjans electrònics amb les administracions públiques, els subjectes següents:",
+      "respostes": {
+        "a": "Els qui exerceixin una activitat professional per a la qual es requereixi col·legiació obligatòria, per als tràmits i actuacions que realitzin amb les administracions públiques en exercici d'aquesta activitat professional.",
+        "b": "Els empleats de les administracions públiques per als tràmits i actuacions que realitzin amb elles per raó de la seva condició d'empleat públic, en la forma en què es determini reglamentàriament per cada administració.",
+        "c": "Les persones jurídiques.",
+        "d": "Totes les respostes anteriors són correctes."
+      },
+      "correcta": "d",
+      "tema": "Funció pública i empleats públics",
+      "opcions_barajables": false,
+      "aparicions": [
+        {
+          "exam_id": "3697",
+          "numero": 22,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_4dad61a7c59f",
+      "pregunta": "L'empleat públic en el supòsit d'adopció o acolliment internacional, si fos necessari el desplaçament previ al país d'origen de l'adoptat, tindrà dret a un permís de fins a 2 mesos de duració, i a percebre:",
+      "respostes": {
+        "a": "Només les retribucions bàsiques.",
+        "b": "Dietes per desplaçaments.",
+        "c": "Les retribucions íntegres.",
+        "d": "Les respostes b i c són correctes."
+      },
+      "correcta": "a",
+      "tema": "Funció pública i empleats públics",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3697",
+          "numero": 23,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_b1e2df024e06",
+      "pregunta": "Segons la Llei 3/2007, de 27 de març, de la funció pública de la Comunitat Autònoma de les Illes Balears, quin dels següents principis no està inclòs expressament com a principi informador de l'accés a la funció pública?",
+      "respostes": {
+        "a": "La garantia de la independència de l'òrgan de selecció.",
+        "b": "L'eficiència, la celeritat i l'agilitat dels procediments selectius.",
+        "c": "L'estabilitat en l'ocupació del personal seleccionat.",
+        "d": "L'especialització i la professionalitat dels membres dels òrgans de selecció."
+      },
+      "correcta": "c",
+      "tema": "Funció pública i empleats públics",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3697",
+          "numero": 24,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_9b2d3873b1e0",
+      "pregunta": "D’acord amb l’article 88.3 del Reglament orgànic del Consell de Mallorca, què es requereix per fer una votació nominal en el Ple?",
+      "respostes": {
+        "a": "Sol·licitud de qualsevol conseller i aprovació del Ple per majoria simple en votació ordinària.",
+        "b": "Sol·licitud d’un grup polític i aprovació del Ple per majoria absoluta en votació ordinària.",
+        "c": "Sol·licitud d’un grup polític i aprovació del Ple per majoria simple en votació ordinària.",
+        "d": "Sol·licitud d’un grup polític i aprovació del Ple per majoria simple en votació secreta."
+      },
+      "correcta": "c",
+      "tema": "Consells Insulars i Consell de Mallorca",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3697",
+          "numero": 25,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_2d6015e59433",
+      "pregunta": "Segons l’article 43 del Reglament orgànic del Consell de Mallorca, a qui correspon gestionar els serveis comuns d’un departament sota l’autoritat del conseller executiu?",
+      "respostes": {
+        "a": "A la persona titular de la Intervenció General de la corporació.",
+        "b": "A la persona titular de la Secretaria General de la corporació.",
+        "c": "A la persona titular d’una direcció insular del departament.",
+        "d": "A la persona titular de la secretaria tècnica del departament."
+      },
+      "correcta": "d",
+      "tema": "Consells Insulars i Consell de Mallorca",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3697",
+          "numero": 26,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_99dbe1885913",
+      "pregunta": "Segons la Llei orgànica 1/2004, de 28 de desembre, de mesures de protecció integral contra la violència de gènere, el temps de suspensió de la cotització a la Seguretat Social de les persones treballadores víctimes de violència de gènere per extinció del contracte de treball, previstes en la Llei General de la Seguretat Social i en la Llei orgànica 4/2000, d'11 de gener, sobre drets i llibertats dels estrangers a Espanya i la seva integració social, es considerarà:",
+      "respostes": {
+        "a": "Període de cotització efectiva únicament als efectes de prestacions de Seguretat Social.",
+        "b": "Període de cotització parcial als efectes de prestacions de desocupació.",
+        "c": "Període de cotització efectiva als efectes de prestacions de Seguretat Social i de desocupació.",
+        "d": "Període de cotització parcial als efectes de prestacions de Seguretat Social."
+      },
+      "correcta": "c",
+      "tema": "Igualtat i violència de gènere",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3697",
+          "numero": 28,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_45ef46890e47",
+      "pregunta": "La modernització de l'Administració pública exigeix:",
+      "respostes": {
+        "a": "L’adopció de mesures per millorar l’eficiència dels recursos humans a les Administracions públiques.",
+        "b": "L’adopció de mesures per reduir l’elevada temporalitat existent a les Administracions públiques.",
+        "c": "L’adopció de mesures per prevenir i sancionar l’abús i el frau en la temporalitat de les contractacions.",
+        "d": "Totes les respostes anteriors són correctes."
+      },
+      "correcta": "d",
+      "tema": "Funció pública i empleats públics",
+      "opcions_barajables": false,
+      "aparicions": [
+        {
+          "exam_id": "3697",
+          "numero": 29,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_ba732710d649",
+      "pregunta": "De conformitat amb l’article 3.1 de la Llei 4/2022, de 28 de juny, de consells insulars, integren els consells insulars:",
+      "respostes": {
+        "a": "Els consellers triats per cadascuna de les illes de Mallorca, Menorca, Eivissa i Formentera, en els termes que assenyalen l'Estatut d'autonomia i la legislació electoral dels consells insulars.",
+        "b": "Els diputats triats pel Parlament a les illes de Mallorca, Menorca i Eivissa i Formentera.",
+        "c": "Els consellers triats per cadascuna de les illes de Mallorca, Menorca i Eivissa, en els termes que assenyalen l'Estatut d'autonomia i la legislació electoral dels consells insulars. El Consell Insular de Formentera estarà integrat pels candidats electes en les eleccions municipals que tenen lloc en aquesta illa.",
+        "d": "Els diputats triats pel Parlament a les illes de Mallorca, Menorca i Eivissa. El Consell Insular de Formentera està integrat pels diputats electes en les eleccions municipals que tenen lloc en aquesta illa."
+      },
+      "correcta": "c",
+      "tema": "Consells Insulars i Consell de Mallorca",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3697",
+          "numero": 30,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_8580bf2e9082",
+      "pregunta": "Assenyala la resposta INCORRECTA: la Llei orgànica 3/2007, de 22 de març, per a la igualtat efectiva de dones i homes preveu mesures dirigides a:",
+      "respostes": {
+        "a": "Eliminar i corregir tota forma de discriminació per raó de sexe en el sector privat.",
+        "b": "Eliminar les formes de discriminació per raó de sexe que afecten exclusivament a les persones que tenen nacionalitat espanyola.",
+        "c": "Eliminar i corregir tota forma de discriminació per raó de sexe en el sector públic.",
+        "d": "Eliminar i corregir tota forma de discriminació per raó de sexe en els sectors públic i privat."
+      },
+      "correcta": "b",
+      "tema": "Igualtat i violència de gènere",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3697",
+          "numero": 31,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_c7aee39ae463",
+      "pregunta": "Segons l'article 8 de l'Estatut d'autonomia de les Illes Balears, la comunitat autònoma articula la seva organització territorial:",
+      "respostes": {
+        "a": "En Govern Balear, consells insulars i ajuntaments.",
+        "b": "En illes.",
+        "c": "En consells insulars i ajuntaments.",
+        "d": "En illes i municipis."
+      },
+      "correcta": "d",
+      "tema": "Consells Insulars i Consell de Mallorca",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3697",
+          "numero": 32,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_7679c06be400",
+      "pregunta": "D’acord amb l’article 35 del reglament orgànic del Consell de Mallorca, el Consell Executiu l’integren:",
+      "respostes": {
+        "a": "El president o la presidenta del Consell de Mallorca, el vicepresident o la vicepresidenta o vicepresidents i vicepresidentes i els consellers executius i les conselleres executives, en un nombre no inferior a set.",
+        "b": "El president o la presidenta del Consell de Mallorca, el vicepresident o la vicepresidenta o vicepresidents i vicepresidentes i els consellers executius i les conselleres executives, en un nombre no inferior a tres.",
+        "c": "El president o la presidenta del Consell de Mallorca, el vicepresident o la vicepresidenta o vicepresidents i vicepresidentes i els consellers executius i les conselleres executives, en un nombre no inferior a cinc.",
+        "d": "El president o la presidenta del Consell de Mallorca, el vicepresident o la vicepresidenta o vicepresidents i vicepresidentes i els consellers executius i les conselleres executives, en un nombre no inferior a deu."
+      },
+      "correcta": "b",
+      "tema": "Consells Insulars i Consell de Mallorca",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3697",
+          "numero": 33,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_c53a3178f8c2",
+      "pregunta": "D’acord amb la Llei 31/1995, de 8 de novembre, de prevenció de riscos laborals, qualsevol característica del treball que pot tenir una influència significativa en la generació de riscos per a la seguretat i la salut del treballador s’entén per:",
+      "respostes": {
+        "a": "Estudi de riscos de protecció.",
+        "b": "Condició de treball.",
+        "c": "Risc laboral.",
+        "d": "Perill a estudiar."
+      },
+      "correcta": "b",
+      "tema": "Prevenció de riscos laborals",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3697",
+          "numero": 34,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_50790c1987eb",
+      "pregunta": "Les mesures obligatòries que s'han d'aplicar als estudis i estadístiques que elaborin els poders públics per integrar de manera efectiva la perspectiva de gènere:",
+      "respostes": {
+        "a": "No són d'obligat compliment per part de les administracions públiques.",
+        "b": "Són d'obligat compliment, però es podrà justificar l'incompliment d'una d'aquestes mesures.",
+        "c": "Són d'obligat compliment, i només es podrà justificar l'incompliment d'alguna d'aquestes mesures de manera excepcional, mitjançant informe motivat i aprovat per l'òrgan competent.",
+        "d": "Són d'obligat compliment, però es podrà justificar l'incompliment de més d'una d'aquestes mesures de manera motivada, mitjançant informe aprovat per la Comissió d'Igualtat de l'organisme que realitzi els estudis i estadístiques."
+      },
+      "correcta": "c",
+      "tema": "Igualtat i violència de gènere",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3697",
+          "numero": 36,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_99e5c0fc2348",
+      "pregunta": "D’acord amb la Llei 39/2015, d’1 d'octubre, del procediment administratiu comú de les administracions públiques, si l’interessat ha estat notificat per diferents vies, s’ha de prendre com a data de notificació:",
+      "respostes": {
+        "a": "La que determini l’interessat.",
+        "b": "La que s’hagi produït en primer lloc.",
+        "c": "La que s'hagi produït en darrer lloc.",
+        "d": "La que resulti més favorable per a l'interessat."
+      },
+      "correcta": "b",
+      "tema": "Procediment administratiu i règim jurídic",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3697",
+          "numero": 38,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_a27d7105b61a",
+      "pregunta": "Segons la Constitució Espanyola de 1978, quin és el termini màxim de durada de la detenció preventiva abans que el detingut sigui posat en llibertat o a disposició judicial?",
+      "respostes": {
+        "a": "96 hores.",
+        "b": "72 hores.",
+        "c": "24 hores.",
+        "d": "48 hores."
+      },
+      "correcta": "b",
+      "tema": "Constitució Espanyola",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3697",
+          "numero": 39,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_6c169fc443c3",
+      "pregunta": "No és una funció del director/directora gerent de l’Institut Mallorquí d’Afers Socials:",
+      "respostes": {
+        "a": "Declaració de l'aptitud o no aptitud de l'acolliment familiar de les persones que s'ofereixen com a acollidors.",
+        "b": "Concedir els permisos, les llicències, les reduccions de jornada i vacances del personal.",
+        "c": "Resoldre les sol·licituds de reconeixement de compatibilitat de personal.",
+        "d": "Presidir les meses de contractació."
+      },
+      "correcta": "a",
+      "tema": "IMAS",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3697",
+          "numero": 40,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_999e79ecb9dd",
+      "pregunta": "La gestió del pressupost de despeses es realitza en les següents fases:",
+      "respostes": {
+        "a": "Autorització, disposició o compromís, reconeixement i liquidació de l’obligació, ordenació del pagament.",
+        "b": "Aprovació del pressupost, execució, liquidació.",
+        "c": "Només reconeixement i ordenació del pagament.",
+        "d": "Cap de les anteriors."
+      },
+      "correcta": "a",
+      "tema": "Hisendes locals i pressuposts",
+      "opcions_barajables": false,
+      "aparicions": [
+        {
+          "exam_id": "3697",
+          "numero": 41,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_e377015a1e71",
+      "pregunta": "Quin paper juga el Consell Consultiu de les Illes Balears en el procediment d'elaboració de les normes que dicten els consells insulars?",
+      "respostes": {
+        "a": "Cap, el Consell Consultiu només dictamina per al Govern de les Illes Balears.",
+        "b": "Actua com a tribunal penal en cas que la norma sigui il·legal.",
+        "c": "Ha d'aprovar-les abans de la votació política del Ple de manera vinculant.",
+        "d": "S'ha de sol·licitar el seu dictamen preceptiu (però generalment no vinculant) en els projectes de reglaments executius o de desenvolupament de lleis, així com en els projectes de normes insulars."
+      },
+      "correcta": "d",
+      "tema": "Consells Insulars i Consell de Mallorca",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3697",
+          "numero": 42,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_c93bc6e9ea38",
+      "pregunta": "Quina és la primera fase d'execució de la despesa?",
+      "respostes": {
+        "a": "Pagament.",
+        "b": "Autorització de la despesa.",
+        "c": "Reconeixement de l'obligació.",
+        "d": "Ordenació del pagament."
+      },
+      "correcta": "b",
+      "tema": "Hisendes locals i pressuposts",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3697",
+          "numero": 43,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_be64797eb7dc",
+      "pregunta": "De conformitat amb l’article 18 de la Llei 4/2022, de 28 de juny, de consells insulars, les comissions del ple del consell insular:",
+      "respostes": {
+        "a": "El ple funciona també en comissions, permanents, extraordinàries o urgents, d'acord amb el que es preveu en el reglament orgànic.",
+        "b": "Tenen entre les seves competències, l'estudi, l’informe o la consulta dels assumptes que han de ser sotmesos a la decisió del Ple i del Consell Executiu.",
+        "c": "Estan integrades pels membres que designin els grups polítics en proporció al nombre de consellers insulars que els representin en el Ple.",
+        "d": "Tenen entre les seves competències el seguiment, la fiscalització i el control de la gestió de la presidència, del Consell Executiu i dels seus membres."
+      },
+      "correcta": "c",
+      "tema": "Consells Insulars i Consell de Mallorca",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3697",
+          "numero": 44,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_85f9e455fe88",
+      "pregunta": "Quina disposició constitucional reconeix expressament l'existència de Consells i Cabildos Insulars com a òrgans de govern propis de les illes, garantint la seva autonomia local específica?",
+      "respostes": {
+        "a": "La que estableix el valor intern dels tractats internacionals.",
+        "b": "La que garanteix l'autonomia municipal mitjançant corporacions representatives.",
+        "c": "La que regula la província i preveu que les illes comptin amb òrgans de govern propis.",
+        "d": "La que defineix l'organització territorial bàsica de l'Estat."
+      },
+      "correcta": "c",
+      "tema": "Règim local",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3697",
+          "numero": 45,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_e20bd0117b5f",
+      "pregunta": "D’acord amb l’article 45 de l’Estatut d’autonomia de les Illes Balears:",
+      "respostes": {
+        "a": "Els acords, tant al Ple, com a les comissions, perquè siguin vàlids, hauran de ser adoptats en sessions convocades reglamentàriament, amb l’assistència de la majoria dels components i per aprovació de la majoria dels presents, excepte en aquells casos en què la llei o el reglament n’exigeixin un quòrum més elevat.",
+        "b": "Els acords, tant al Ple, com a les comissions, perquè siguin vàlids, hauran de ser adoptats en sessions convocades reglamentàriament, amb l’assistència de la majoria absoluta dels components i per aprovació de la majoria dels presents, excepte en aquells casos en què la llei o el reglament n’exigeixin un quòrum més elevat.",
+        "c": "El Parlament no pot crear comissions especials d’investigació.",
+        "d": "Els acords, tant al Ple, com a les comissions, perquè siguin vàlids, hauran de ser adoptats en sessions convocades reglamentàriament, amb l’assistència de tres cinquenes parts dels components i per aprovació de la majoria dels presents, excepte en aquells casos en què la llei o el reglament n’exigeixin un quòrum més elevat."
+      },
+      "correcta": "a",
+      "tema": "Estatut d'Autonomia de les Illes Balears",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3697",
+          "numero": 46,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_04c7d7cb4097",
+      "pregunta": "La Llei 53/1984, de 26 desembre, d'incompatibilitats del personal al servei de les administracions públiques regula que la direcció de seminaris o el dictat de cursos en centres oficials de formació de funcionaris s'exceptua del règim d'incompatibilitats sempre que:",
+      "respostes": {
+        "a": "Tingui caràcter permanent o habitual.",
+        "b": "No tingui caràcter permanent o habitual i suposi més de 90 hores a l'any.",
+        "c": "No tingui caràcter permanent o habitual ni suposi més de setanta-cinc hores a l'any.",
+        "d": "Sempre que suposi més de 80 hores a l'any."
+      },
+      "correcta": "c",
+      "tema": "Funció pública i empleats públics",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3697",
+          "numero": 47,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_d8fe57041ca3",
+      "pregunta": "En qualitat d’administracions públiques de caràcter territorial, d’acord amb l’article 1 de la Llei 7/1985, de 2 d’abril, de Bases de règim local, i dins l’àmbit de les seves competències corresponen en tot cas als municipis, províncies i les illes:",
+      "respostes": {
+        "a": "La potestat de programació i planificació.",
+        "b": "Les potestats reglamentàries i d’autoorganització.",
+        "c": "Les potestats tributària i financera.",
+        "d": "Totes les respostes són correctes."
+      },
+      "correcta": "d",
+      "tema": "Règim local",
+      "opcions_barajables": false,
+      "aparicions": [
+        {
+          "exam_id": "3697",
+          "numero": 48,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_a18f4f27f215",
+      "pregunta": "Els actes dels òrgans insulars dels consells insulars adopten la forma següent:",
+      "respostes": {
+        "a": "Els dictats pel president, decrets de la presidència.",
+        "b": "Els dictats pel consell executiu, acords del consell executiu.",
+        "c": "Els dictats pel ple, acord plenari.",
+        "d": "Totes les respostes anteriors són correctes."
+      },
+      "correcta": "d",
+      "tema": "Consells Insulars i Consell de Mallorca",
+      "opcions_barajables": false,
+      "aparicions": [
+        {
+          "exam_id": "3697",
+          "numero": 49,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_2871de17be46",
+      "pregunta": "En que consisteix l’oferta d'ocupació pública anual?",
+      "respostes": {
+        "a": "L’accés a l’ocupació pública s’ha de dur a terme mitjançant els sistemes d’oposició, concurs oposició o concurs.",
+        "b": "Constitueix el conjunt de places vacants de personal funcionari i interí, amb dotació pressupostària, que s’han de cobrir necessàriament amb el personal existent.",
+        "c": "El conjunt de places vacants de personal funcionari i de personal laboral, amb dotació pressupostària, la cobertura de les quals resulta necessària i no és possible amb el personal existent.",
+        "d": "Constitueix en el conjunt de places vacants de personal funcionari, laboral i personal eventual, amb i sense dotació pressupostària, que s’han de cobrir necessàriament."
+      },
+      "correcta": "c",
+      "tema": "Funció pública i empleats públics",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3697",
+          "numero": 50,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_157e34085f05",
+      "pregunta": "En els municipis, d’acord amb l’article 140 de la Constitució Espanyola:",
+      "respostes": {
+        "a": "Els regidors seran elegits pels veïns del municipi mitjançant sufragi universal, igual, directe i secret, en la forma establerta per la llei.",
+        "b": "Els batles seran elegits pels regidors o pels veïns.",
+        "c": "La llei regularà les condicions en les que procedeixi el règim de consell obert.",
+        "d": "Totes les respostes són correctes."
+      },
+      "correcta": "d",
+      "tema": "Règim local",
+      "opcions_barajables": false,
+      "aparicions": [
+        {
+          "exam_id": "3697",
+          "numero": 51,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_f01e53c4e11e",
+      "pregunta": "D'acord amb la Llei 31/1995, de 8 de novembre, de prevenció de riscos laborals, els treballadors hauran de cooperar amb l'empresari perquè aquest pugui garantir unes condicions de treball segures?",
+      "respostes": {
+        "a": "Només quan existeixi representació sindical.",
+        "b": "Sí, i perquè no comportin riscos per a la seguretat i la salut dels treballadors.",
+        "c": "No, aquesta obligació correspon exclusivament a l'empresari.",
+        "d": "Únicament si es tracta de situacions de risc greu."
+      },
+      "correcta": "b",
+      "tema": "Prevenció de riscos laborals",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3697",
+          "numero": 52,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_d9894fe36cb1",
+      "pregunta": "D’acord amb l’article 4 de la Llei 39/2015, d'1 d'octubre, del procediment administratiu comú de les administracions públiques, es consideren interessats en el procediment administratiu. Indica la resposta incorrecta:",
+      "respostes": {
+        "a": "Aquells els interessos dels quals legítims, individuals o col·lectius, puguin resultar afectats per la resolució i es personin en el procediment mentre no hagi recaigut resolució definitiva.",
+        "b": "Els qui, sense haver iniciat el procediment, tinguin drets que puguin resultar afectats per la decisió que s'adopti en aquest.",
+        "c": "Qualsevol persona jurídica que no tingui capacitat d’obrar d’acord amb les normes civils.",
+        "d": "Els qui el promoguin com a titulars de drets o interessos legítims individuals o col·lectius."
+      },
+      "correcta": "c",
+      "tema": "Procediment administratiu i règim jurídic",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3697",
+          "numero": 54,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_d5ecc5dc6a73",
+      "pregunta": "En relació amb la classificació dels empleats públics, quina és la correcta segons l'article 8.2 del TREBEP?",
+      "respostes": {
+        "a": "Funcionaris de carrera, funcionaris interins i personal laboral, fix o temporal, amb exclusió del personal eventual, que té un règim propi.",
+        "b": "Funcionaris de carrera, funcionaris interins, personal laboral fix i temporal, personal eventual i personal directiu professional.",
+        "c": "Funcionaris de carrera, personal laboral fix, personal laboral temporal i personal eventual, sense distinció de la figura del funcionari interí.",
+        "d": "Funcionaris de carrera, funcionaris interins, personal laboral (fix, per temps indefinit o temporal) i personal eventual."
+      },
+      "correcta": "d",
+      "tema": "Funció pública i empleats públics",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3697",
+          "numero": 55,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_0b0b1488aeb7",
+      "pregunta": "Els tractats internacionals formaran part de l'ordenament intern:",
+      "respostes": {
+        "a": "Una vegada publicats oficialment a Espanya.",
+        "b": "Només els vàlidament celebrats, un cop publicats oficialment al DOCE.",
+        "c": "Només els vàlidament celebrats.",
+        "d": "Només els vàlidament celebrats, una vegada publicats oficialment a Espanya."
+      },
+      "correcta": "d",
+      "tema": "Constitució Espanyola",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3697",
+          "numero": 56,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_e2953a208b24",
+      "pregunta": "Les bases d'execució del pressupost serveixen per a:",
+      "respostes": {
+        "a": "Regular l'organització política municipal.",
+        "b": "Aprovar les ordenances fiscals.",
+        "c": "Adaptar la normativa pressupostària a l'organització de l'entitat.",
+        "d": "Liquidar el pressupost."
+      },
+      "correcta": "c",
+      "tema": "Hisendes locals i pressuposts",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3697",
+          "numero": 57,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_ab48cea180aa",
+      "pregunta": "Com es designen els senadors autonòmics de la Comunitat Autònoma de les Illes Balears?",
+      "respostes": {
+        "a": "Mitjançant designació del Parlament de les Illes Balears d’acord amb la representació dels grups.",
+        "b": "Per nomenament del President de la CAIB.",
+        "c": "Pel Govern central.",
+        "d": "Mitjançant elecció directa dels ciutadans."
+      },
+      "correcta": "a",
+      "tema": "Estatut d'Autonomia de les Illes Balears",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3697",
+          "numero": 60,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_09b03b4f60b1",
+      "pregunta": "De conformitat amb la Llei 39/2015, d’1 d’octubre, les persones interessades que s’adrecin als òrgans de l’Administració General de l’Estat amb seu al territori d’una comunitat autònoma:",
+      "respostes": {
+        "a": "Podran utilitzar també la llengua que hi sigui cooficial, tot i que els documents s’han de tramitar en la llengua que determini el secretari de l’Administració.",
+        "b": "No podran utilitzar també la llengua que hi sigui cooficial.",
+        "c": "Podran utilitzar també la llengua que hi sigui cooficial, tot i que els documents s’han de tramitar en la llengua que determini el director general.",
+        "d": "Podran utilitzar també la llengua que hi sigui cooficial en ella."
+      },
+      "correcta": "d",
+      "tema": "Procediment administratiu i règim jurídic",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3697",
+          "numero": 61,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_bdd409e91bde",
+      "pregunta": "D'acord amb la Llei orgànica 3/2007, de 22 de març, per a la igualtat efectiva de dones i homes, els nomenaments i designacions dels càrrecs de responsabilitat realitzats pels poders públics procuraran atendre el principi de:",
+      "respostes": {
+        "a": "Transversalitat.",
+        "b": "Igualtat de tracte.",
+        "c": "No segregació per raó de sexe.",
+        "d": "Presència equilibrada de dones i homes."
+      },
+      "correcta": "d",
+      "tema": "Igualtat i violència de gènere",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3697",
+          "numero": 64,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_3b33baa382d1",
+      "pregunta": "Segons la Llei 39/2015, d’1 d'octubre, del procediment administratiu comú de les administracions públiques, en quins supòsits s’ha de practicar la notificació mitjançant anuncis?",
+      "respostes": {
+        "a": "Quan l’interessat demani expressament aquest tipus de notificació a l’inici del procediment.",
+        "b": "Quan els interessats en un procediment siguin desconeguts, s’ignori el lloc de la notificació o bé, un cop aquesta s’hagi intentat, no s’hagi pogut practicar.",
+        "c": "Quan els interessats en un procediment hagin rebutjat la notificació.",
+        "d": "Quan l’òrgan que dicti les resolucions i els actes administratius no hagi notificat a l’interessat dins del termini de deu dies a partir de la data en què s’hagi dictat l’acte."
+      },
+      "correcta": "b",
+      "tema": "Procediment administratiu i règim jurídic",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3697",
+          "numero": 66,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_9a96293a2d4f",
+      "pregunta": "Segons la Llei orgànica 3/2007, de 22 de març, per a la igualtat efectiva de dones i homes, la discriminació directa per raó de sexe és:",
+      "respostes": {
+        "a": "La situació en què una disposició, criteri o pràctica aparentment neutres posa a persones d’un sexe en desavantatge particular respecte de persones de l’altre sexe.",
+        "b": "La situació en què es troba una persona que sigui, hagi estat o pogués ser tractada, per raó del seu sexe, de manera menys favorable que una altra en situació comparable.",
+        "c": "Qualsevol comportament, verbal o físic, de naturalesa sexual que tengui el propòsit o produeixi l’efecte d’atemptar contra la dignitat d’una persona.",
+        "d": "Qualsevol comportament realitzat en funció del sexe d’una persona, amb el propòsit o l’efecte d’atemptar contra la seva dignitat i de crear un entorn intimidatori, degradant o ofensiu."
+      },
+      "correcta": "b",
+      "tema": "Igualtat i violència de gènere",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3697",
+          "numero": 67,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_499f85222601",
+      "pregunta": "De conformitat amb l’article 2.1 de la Llei 39/2015, d'1 d'octubre, del procediment administratiu comú de les administracions públiques, aquesta llei s’aplica:",
+      "respostes": {
+        "a": "Al sector públic, que comprèn: a) l’Administració General de l’Estat; b) les administracions de les comunitats autònomes; c) les entitats que integren l’Administració local; i d) el sector públic institucional.",
+        "b": "Al sector públic, que comprèn: a) l’Administració General de l’Estat; b) les administracions de les comunitats autònomes; c) les entitats que integren l’Administració local; i d) el sector públic institucional. El sector públic institucional està integrat en tots els casos per les «Agencias Estatales y Autonómicas».",
+        "c": "Al sector públic, que comprèn: a) l’Administració General de l’Estat; b) les administracions de les comunitats autònomes; c) les entitats que integren l’Administració local, exceptuant a les províncies i a les illes; i d) el sector públic institucional.",
+        "d": "Al sector públic, que comprèn: a) l’Administració General de l’Estat; b) les administracions de les comunitats autònomes; c) les entitats que integren l’Administració local i als col·legis professionals."
+      },
+      "correcta": "a",
+      "tema": "Procediment administratiu i règim jurídic",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3697",
+          "numero": 68,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_29f8d5f29a66",
+      "pregunta": "D'acord amb la Llei 7/1985, de 2 d'abril, Reguladora de les bases del règim local, els municipis poden aprovar reglaments i ordenances:",
+      "respostes": {
+        "a": "Només si són aprovats pel Govern autonòmic.",
+        "b": "Sempre que siguin publicats al Butlletí Oficial de l'Estat.",
+        "c": "En l'àmbit de les seves competències.",
+        "d": "Només quan hi ha delegació expressa de l'Estat."
+      },
+      "correcta": "c",
+      "tema": "Règim local",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3697",
+          "numero": 69,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_2348f86eccc1",
+      "pregunta": "De conformitat amb el que disposa la Llei 39/2015, d'1 d'octubre, del Procediment Administratiu Comú de les Administracions Públiques, tret que en la norma corresponent es fixi termini diferent, els tràmits que hagin d’executar els interessats hauran de realitzar-se en el termini de:",
+      "respostes": {
+        "a": "Deu dies a partir del dia de la notificació del corresponent acte.",
+        "b": "Quinze dies a partir del següent al de la notificació del corresponent acte.",
+        "c": "Deu dies a partir del següent al de la notificació del corresponent acte.",
+        "d": "Quinze dies a partir del dia de la notificació del corresponent acte."
+      },
+      "correcta": "c",
+      "tema": "Procediment administratiu i règim jurídic",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3697",
+          "numero": 70,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_409ec2627274",
+      "pregunta": "Quin dels procediments següents no preveu l'article 78.3 del TREBEP com a procediment de provisió que les lleis de funció pública poden establir, a més del concurs i la lliure designació amb convocatòria pública?",
+      "respostes": {
+        "a": "L'adjudicació de llocs per sorteig entre els candidats que reuneixin els requisits.",
+        "b": "La mobilitat per motius de salut o rehabilitació del funcionari.",
+        "c": "Les permutes entre llocs de treball.",
+        "d": "Els supòsits de mobilitat a què es refereix l'article 81.2."
+      },
+      "correcta": "a",
+      "tema": "Funció pública i empleats públics",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3697",
+          "numero": 72,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_2ed0d4c64540",
+      "pregunta": "Els resultats de la vigilància de la salut, segons la Llei 31/1995, de 8 de novembre, de prevenció de riscos laborals es comuniquen a:",
+      "respostes": {
+        "a": "Els treballadors i representants.",
+        "b": "Els treballadors afectats.",
+        "c": "L’empresari, representants i treballadors.",
+        "d": "La Inspecció de Treball i Seguretat Social."
+      },
+      "correcta": "b",
+      "tema": "Prevenció de riscos laborals",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3697",
+          "numero": 73,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_abbf8032d164",
+      "pregunta": "Quina diferència essencial existeix entre l'autonomia local i l'autonòmica?",
+      "respostes": {
+        "a": "L'autonomia autonòmica depèn de la Carta Europea d'Autonomia Local.",
+        "b": "L'autonomia local està reconeguda únicament per llei, no per la Constitució.",
+        "c": "Les entitats locals manquen de poder normatiu legislatiu.",
+        "d": "Només les Comunitats Autònomes tenen un territori definit."
+      },
+      "correcta": "c",
+      "tema": "Règim local",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3697",
+          "numero": 74,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_e8d6dda7b3df",
+      "pregunta": "Els actes nuls:",
+      "respostes": {
+        "a": "Poden ser convalidats mitjançant actes expressos de l'Administració en tal sentit.",
+        "b": "Poden ser convalidats pel transcurs del temps.",
+        "c": "No poden ser convalidats.",
+        "d": "Cap resposta és correcta."
+      },
+      "correcta": "c",
+      "tema": "Procediment administratiu i règim jurídic",
+      "opcions_barajables": false,
+      "aparicions": [
+        {
+          "exam_id": "3697",
+          "numero": 75,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_a28a057be348",
+      "pregunta": "D'acord amb la Constitució Espanyola de 1978, quina és la forma política de l'Estat espanyol?",
+      "respostes": {
+        "a": "La Monarquia hereditària.",
+        "b": "L'estat social i democràtic de dret.",
+        "c": "La Monarquia parlamentària.",
+        "d": "La Monarquia representativa."
+      },
+      "correcta": "c",
+      "tema": "Constitució Espanyola",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3697",
+          "numero": 77,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_a2bba0df74fa",
+      "pregunta": "Quina és la naturalesa jurídica i el valor de compliment d'un ban dictat per un alcalde o alcaldessa?",
+      "respostes": {
+        "a": "És una manifestació de la potestat reglamentària que serveix per a innovar l'ordenament jurídic lliurement.",
+        "b": "No té cap caràcter obligatori, és merament informatiu.",
+        "c": "És un acte dictat en l'àmbit de les seves competències ordinàries o d'emergència, obligatori per als ciutadans, però no pot contradir les lleis ni les ordenances del Ple.",
+        "d": "Té rang de llei local i pot derogar ordenances anteriors."
+      },
+      "correcta": "c",
+      "tema": "Règim local",
+      "opcions_barajables": false,
+      "aparicions": [
+        {
+          "exam_id": "3697",
+          "numero": 78,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_8306af97de24",
+      "pregunta": "D’acord amb l’article 12 de la Llei 39/2015 relatiu a l’assistència en l’ús de mitjans electrònics als interessats, quina de les afirmacions següents és incorrecta?",
+      "respostes": {
+        "a": "Les administracions públiques han d’assistir en l’ús de mitjans electrònics a les persones físiques i/o jurídiques que així ho sol·licitin, especialment pel que fa a la identificació i signatura electrònica, presentació de sol·licituds a través del registre electrònic general i obtenció de còpies autèntiques.",
+        "b": "Cal que l’interessat que no tingui els mitjans electrònics necessaris s’identifiqui davant el funcionari i presti el seu consentiment exprés per tal que el funcionari el pugui representar, fet del qual ha de quedar constància per als casos de discrepància o litigi.",
+        "c": "Les administracions públiques han de garantir que els interessats es puguin relacionar amb l’Administració a través de mitjans electrònics, per a la qual cosa han de posar a la seva disposició els canals d’accés que siguin necessaris així com els sistemes i les aplicacions que es determinin en cada cas.",
+        "d": "Si algun dels interessats no disposa dels mitjans electrònics necessaris, la seva identificació o signatura electrònica en el procediment administratiu la pot efectuar de manera vàlida un funcionari públic mitjançant l’ús del sistema de signatura electrònica del qual estigui dotat per a això."
+      },
+      "correcta": "a",
+      "tema": "Procediment administratiu i règim jurídic",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3697",
+          "numero": 79,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_28f1b818c3b4",
+      "pregunta": "L'incompliment de les normes d'incompatibilitat constitueix:",
+      "respostes": {
+        "a": "Falta molt greu, quan doni lloc a una situació d' incompatibilitat.",
+        "b": "No constitueix falta.",
+        "c": "Falta lleu, si s' ha comunicat la incompatibilitat abans de l'inici del corresponent procediment disciplinari.",
+        "d": "Falta lleu."
+      },
+      "correcta": "a",
+      "tema": "Funció pública i empleats públics",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3697",
+          "numero": 80,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_5a3e085379c7",
+      "pregunta": "Segons la Constitució Espanyola, els pares han de prestar assistència de tot ordre a:",
+      "respostes": {
+        "a": "Els fills que hi ha hagut dins el matrimoni, fins que assoleixin la independència econòmica i en els altres casos en què legalment procedeixi.",
+        "b": "Els fills que hi ha hagut dins del matrimoni, durant la seva minoria d'edat i en els altres casos en què legalment procedeixi.",
+        "c": "Els fills que hi ha hagut dins o fora del matrimoni, fins que assoleixin la independència econòmica i en els altres casos que legalment procedeixin.",
+        "d": "Els fills que hi ha hagut dins o fora del matrimoni, durant la seva minoria d'edat i en els altres casos en què legalment procedeixi."
+      },
+      "correcta": "d",
+      "tema": "Constitució Espanyola",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3697",
+          "numero": 82,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_39f0ee5d9aaa",
+      "pregunta": "Quina és la funció de la Sindicatura de Greuges segons l’Estatut d’Autonomia de les Illes Balears?",
+      "respostes": {
+        "a": "La defensa de les llibertats i dels drets no fonamentals dels ciutadans, així com per supervisar i investigar les activitats de l’Administració de la Comunitat Autònoma de les Illes Balears.",
+        "b": "La defensa de les llibertats i dels drets fonamentals dels ciutadans, així com per supervisar i investigar les activitats de l’Administració de l’Estat a les Illes Balears.",
+        "c": "La defensa de les llibertats i dels drets fonamentals dels ciutadans, així com per supervisar i investigar les activitats de l’Administració de la Comunitat Autònoma de les Illes Balears.",
+        "d": "La defensa dels drets civils i polítics dels ciutadans, així com per supervisar i investigar les activitats de l’Administració de la Comunitat Autònoma de les Illes Balears."
+      },
+      "correcta": "c",
+      "tema": "Estatut d'Autonomia de les Illes Balears",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3697",
+          "numero": 83,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_9cac2290055f",
+      "pregunta": "D'acord amb l'article 5 de la Llei 39/2015, d’1 d’octubre, si es presenta un recurs en nom d'un tercer i la representació no està correctament acreditada, quina és la conseqüència jurídica immediata?",
+      "respostes": {
+        "a": "Es considerarà l'acte com a no presentat, obligant l'interessat a reiniciar tot el procediment des del principi.",
+        "b": "L’òrgan administratiu atorgarà un termini de deu dies per a l’esmena, o d’un termini superior quan les circumstàncies del cas ho requereixin.",
+        "c": "El recurs es desestimarà directament sense possibilitat de cap tipus d'al·legació.",
+        "d": "L'Administració arxivarà l'expedient d'ofici l'endemà mateix de la presentació."
+      },
+      "correcta": "b",
+      "tema": "Procediment administratiu i règim jurídic",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3697",
+          "numero": 84,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_446f3014e7ec",
+      "pregunta": "Les institucions de govern de cada una de les illes són:",
+      "respostes": {
+        "a": "Els consells insulars i les mancomunitats.",
+        "b": "Els parlaments.",
+        "c": "Els consells insulars.",
+        "d": "Els ajuntaments."
+      },
+      "correcta": "c",
+      "tema": "Consells Insulars i Consell de Mallorca",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3697",
+          "numero": 85,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_5fa43cb4430e",
+      "pregunta": "Quina modificació pressupostària consisteix a traslladar crèdit d'una aplicació pressupostària a una altra?",
+      "respostes": {
+        "a": "Transferència de crèdit.",
+        "b": "Incorporació de romanents.",
+        "c": "Generació de crèdit.",
+        "d": "Crèdit extraordinari."
+      },
+      "correcta": "a",
+      "tema": "Hisendes locals i pressuposts",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3697",
+          "numero": 86,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_c8a7fd4cea84",
+      "pregunta": "Quin és el procediment bàsic obligatori per a l'aprovació de les ordenances locals segons la normativa de règim local?",
+      "respostes": {
+        "a": "Aprovació per l'alcalde, publicació al BOIB i entrada en vigor immediata.",
+        "b": "Emissió de dictamen pel Consell Consultiu de les Illes Balears de forma prèvia a qualsevol votació.",
+        "c": "Aprovació pel Consell Insular corresponent i tràmit de ratificació pel Ple de l'Ajuntament.",
+        "d": "Aprovació inicial pel Ple, informació pública i audiència als interessats (mínim 30 dies), resolució de reclamacions i aprovació definitiva pel Ple."
+      },
+      "correcta": "d",
+      "tema": "Consells Insulars i Consell de Mallorca",
+      "opcions_barajables": true,
+      "aparicions": [
+        {
+          "exam_id": "3697",
+          "numero": 88,
+          "es_reserva": false
+        }
+      ]
+    },
+    {
+      "id": "q_edc15e487db8",
+      "pregunta": "Són principis ètics recollits a l'article 53 del text refós de la Llei de l'Estatut bàsic de l'empleat públic:",
+      "respostes": {
+        "a": "Els empleats públics han de respectar la Constitució i la resta de normes que integren l'ordenament jurídic.",
+        "b": "Han d'ajustar la seva actuació als principis de lleialtat i bona fe amb l'Administració en la qual prestin els seus serveis, i amb els seus superiors, companys, subordinats i amb els ciutadans.",
+        "c": "La seva actuació ha de perseguir la satisfacció dels interessos generals dels ciutadans i s'ha de fonamentar en consideracions objectives orientades cap a la imparcialitat i l'interès comú, al marge de qualsevol altre factor que expressi posicions personals, familiars, corporatives, clientelars o qualssevol altres que puguin topar amb aquest principi.",
+        "d": "Totes les anteriors són correctes."
+      },
+      "correcta": "d",
+      "tema": "Funció pública i empleats públics",
+      "opcions_barajables": false,
+      "aparicions": [
+        {
+          "exam_id": "3697",
           "numero": 89,
           "es_reserva": false
         }
