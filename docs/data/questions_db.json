@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-03T16:38:30Z",
+  "generated_at": "2026-12-10T16:26:46Z",
   "idioma": "ca",
   "stats": {
     "total_exams": 24,
@@ -913,7 +913,7 @@
       },
       "correcta": "b",
       "tema": "Règim local",
-      "opcions_barajables": false,
+      "opcions_barajables": true,
       "aparicions": [
         {
           "exam_id": "2791",
@@ -1333,7 +1333,7 @@
       },
       "correcta": "d",
       "tema": "Prevenció de riscos laborals",
-      "opcions_barajables": false,
+      "opcions_barajables": true,
       "aparicions": [
         {
           "exam_id": "2791",
@@ -1848,7 +1848,7 @@
       },
       "correcta": "a",
       "tema": "Igualtat i violència de gènere",
-      "opcions_barajables": false,
+      "opcions_barajables": true,
       "aparicions": [
         {
           "exam_id": "2791",
@@ -1918,7 +1918,7 @@
       },
       "correcta": "d",
       "tema": "Consells Insulars i Consell de Mallorca",
-      "opcions_barajables": false,
+      "opcions_barajables": true,
       "aparicions": [
         {
           "exam_id": "2791",
@@ -2218,7 +2218,7 @@
       },
       "correcta": "b",
       "tema": "Règim local",
-      "opcions_barajables": false,
+      "opcions_barajables": true,
       "aparicions": [
         {
           "exam_id": "2791",
@@ -2343,7 +2343,7 @@
       },
       "correcta": "c",
       "tema": "Constitució Espanyola",
-      "opcions_barajables": true,
+      "opcions_barajables": false,
       "aparicions": [
         {
           "exam_id": "2828",
@@ -2523,7 +2523,7 @@
       },
       "correcta": "d",
       "tema": "Consells Insulars i Consell de Mallorca",
-      "opcions_barajables": true,
+      "opcions_barajables": false,
       "aparicions": [
         {
           "exam_id": "2828",
@@ -2803,7 +2803,7 @@
       },
       "correcta": "b",
       "tema": "Unió Europea",
-      "opcions_barajables": false,
+      "opcions_barajables": true,
       "aparicions": [
         {
           "exam_id": "2828",
@@ -4023,7 +4023,7 @@
       },
       "correcta": "c",
       "tema": "Constitució Espanyola",
-      "opcions_barajables": true,
+      "opcions_barajables": false,
       "aparicions": [
         {
           "exam_id": "2828",
@@ -4628,7 +4628,7 @@
       },
       "correcta": "c",
       "tema": "Consells Insulars i Consell de Mallorca",
-      "opcions_barajables": false,
+      "opcions_barajables": true,
       "aparicions": [
         {
           "exam_id": "2936",
@@ -5273,7 +5273,7 @@
       },
       "correcta": "d",
       "tema": "Procediment administratiu i règim jurídic",
-      "opcions_barajables": false,
+      "opcions_barajables": true,
       "aparicions": [
         {
           "exam_id": "2936",
@@ -5558,7 +5558,7 @@
       },
       "correcta": "b",
       "tema": "Règim local",
-      "opcions_barajables": false,
+      "opcions_barajables": true,
       "aparicions": [
         {
           "exam_id": "2936",
@@ -5698,7 +5698,7 @@
       },
       "correcta": "a",
       "tema": "Consells Insulars i Consell de Mallorca",
-      "opcions_barajables": true,
+      "opcions_barajables": false,
       "aparicions": [
         {
           "exam_id": "2936",
@@ -6723,7 +6723,7 @@
       },
       "correcta": "d",
       "tema": "Prevenció de riscos laborals",
-      "opcions_barajables": false,
+      "opcions_barajables": true,
       "aparicions": [
         {
           "exam_id": "3163",
@@ -6943,7 +6943,7 @@
       },
       "correcta": "b",
       "tema": "Procediment administratiu i règim jurídic",
-      "opcions_barajables": false,
+      "opcions_barajables": true,
       "aparicions": [
         {
           "exam_id": "3163",
@@ -7363,7 +7363,7 @@
       },
       "correcta": "c",
       "tema": "Constitució Espanyola",
-      "opcions_barajables": false,
+      "opcions_barajables": true,
       "aparicions": [
         {
           "exam_id": "3683",
@@ -8678,7 +8678,7 @@
       },
       "correcta": "a",
       "tema": "Règim local",
-      "opcions_barajables": false,
+      "opcions_barajables": true,
       "aparicions": [
         {
           "exam_id": "3683",
@@ -8923,7 +8923,7 @@
       },
       "correcta": "c",
       "tema": "Règim local",
-      "opcions_barajables": false,
+      "opcions_barajables": true,
       "aparicions": [
         {
           "exam_id": "3683",
@@ -9283,7 +9283,7 @@
       },
       "correcta": "a",
       "tema": "Funció pública i empleats públics",
-      "opcions_barajables": true,
+      "opcions_barajables": false,
       "aparicions": [
         {
           "exam_id": "3697",
@@ -10163,7 +10163,7 @@
       },
       "correcta": "c",
       "tema": "Règim local",
-      "opcions_barajables": false,
+      "opcions_barajables": true,
       "aparicions": [
         {
           "exam_id": "3697",
@@ -11263,7 +11263,7 @@
       },
       "correcta": "c",
       "tema": "Règim local",
-      "opcions_barajables": false,
+      "opcions_barajables": true,
       "aparicions": [
         {
           "exam_id": "149296",
@@ -15308,7 +15308,7 @@
       },
       "correcta": "b",
       "tema": "Règim local",
-      "opcions_barajables": false,
+      "opcions_barajables": true,
       "aparicions": [
         {
           "exam_id": "155787",
@@ -16368,7 +16368,7 @@
       },
       "correcta": "a",
       "tema": "Prevenció de riscos laborals",
-      "opcions_barajables": false,
+      "opcions_barajables": true,
       "aparicions": [
         {
           "exam_id": "155787",
@@ -16458,7 +16458,7 @@
       },
       "correcta": "d",
       "tema": "Protecció de dades",
-      "opcions_barajables": false,
+      "opcions_barajables": true,
       "aparicions": [
         {
           "exam_id": "155787",
@@ -16558,7 +16558,7 @@
       },
       "correcta": "c",
       "tema": "Protecció de dades",
-      "opcions_barajables": false,
+      "opcions_barajables": true,
       "aparicions": [
         {
           "exam_id": "155787",
@@ -17148,7 +17148,7 @@
       },
       "correcta": "c",
       "tema": "Constitució Espanyola",
-      "opcions_barajables": false,
+      "opcions_barajables": true,
       "aparicions": [
         {
           "exam_id": "160676",
@@ -17823,7 +17823,7 @@
       },
       "correcta": "d",
       "tema": "Transparència i bon govern",
-      "opcions_barajables": false,
+      "opcions_barajables": true,
       "aparicions": [
         {
           "exam_id": "160676",
@@ -18048,7 +18048,7 @@
       },
       "correcta": "a",
       "tema": "Constitució Espanyola",
-      "opcions_barajables": false,
+      "opcions_barajables": true,
       "aparicions": [
         {
           "exam_id": "160676",
@@ -18133,7 +18133,7 @@
       },
       "correcta": "d",
       "tema": "Hisendes locals i pressuposts",
-      "opcions_barajables": false,
+      "opcions_barajables": true,
       "aparicions": [
         {
           "exam_id": "160676",
@@ -20213,7 +20213,7 @@
       },
       "correcta": "a",
       "tema": "Protecció de dades",
-      "opcions_barajables": false,
+      "opcions_barajables": true,
       "aparicions": [
         {
           "exam_id": "171208",
@@ -20288,7 +20288,7 @@
       },
       "correcta": "b",
       "tema": "Igualtat i violència de gènere",
-      "opcions_barajables": false,
+      "opcions_barajables": true,
       "aparicions": [
         {
           "exam_id": "171208",
@@ -20898,7 +20898,7 @@
       },
       "correcta": "d",
       "tema": "Constitució Espanyola",
-      "opcions_barajables": false,
+      "opcions_barajables": true,
       "aparicions": [
         {
           "exam_id": "173273",
@@ -21618,7 +21618,7 @@
       },
       "correcta": "a",
       "tema": "Règim local",
-      "opcions_barajables": false,
+      "opcions_barajables": true,
       "aparicions": [
         {
           "exam_id": "173273",
@@ -23398,7 +23398,7 @@
       },
       "correcta": "b",
       "tema": "Procediment administratiu i règim jurídic",
-      "opcions_barajables": false,
+      "opcions_barajables": true,
       "aparicions": [
         {
           "exam_id": "178601",
@@ -23638,7 +23638,7 @@
       },
       "correcta": "b",
       "tema": "Prevenció de riscos laborals",
-      "opcions_barajables": false,
+      "opcions_barajables": true,
       "aparicions": [
         {
           "exam_id": "178601",
@@ -23878,7 +23878,7 @@
       },
       "correcta": "a",
       "tema": "Igualtat i violència de gènere",
-      "opcions_barajables": false,
+      "opcions_barajables": true,
       "aparicions": [
         {
           "exam_id": "178601",
@@ -25473,7 +25473,7 @@
       },
       "correcta": "c",
       "tema": "Protecció de dades",
-      "opcions_barajables": false,
+      "opcions_barajables": true,
       "aparicions": [
         {
           "exam_id": "179449",
@@ -27193,7 +27193,7 @@
       },
       "correcta": "b",
       "tema": "Igualtat i violència de gènere",
-      "opcions_barajables": false,
+      "opcions_barajables": true,
       "aparicions": [
         {
           "exam_id": "179561",
@@ -27233,7 +27233,7 @@
       },
       "correcta": "a",
       "tema": "Igualtat i violència de gènere",
-      "opcions_barajables": false,
+      "opcions_barajables": true,
       "aparicions": [
         {
           "exam_id": "179561",
@@ -27473,7 +27473,7 @@
       },
       "correcta": "d",
       "tema": "Constitució Espanyola",
-      "opcions_barajables": true,
+      "opcions_barajables": false,
       "aparicions": [
         {
           "exam_id": "179561",
@@ -29033,7 +29033,7 @@
       },
       "correcta": "c",
       "tema": "Constitució Espanyola",
-      "opcions_barajables": false,
+      "opcions_barajables": true,
       "aparicions": [
         {
           "exam_id": "185332",
@@ -29613,7 +29613,7 @@
       },
       "correcta": "a",
       "tema": "Règim local",
-      "opcions_barajables": false,
+      "opcions_barajables": true,
       "aparicions": [
         {
           "exam_id": "185332",
@@ -29773,7 +29773,7 @@
       },
       "correcta": "c",
       "tema": "Consells Insulars i Consell de Mallorca",
-      "opcions_barajables": false,
+      "opcions_barajables": true,
       "aparicions": [
         {
           "exam_id": "185332",
@@ -31593,7 +31593,7 @@
       },
       "correcta": "d",
       "tema": "Règim local",
-      "opcions_barajables": true,
+      "opcions_barajables": false,
       "aparicions": [
         {
           "exam_id": "185811",
@@ -32868,7 +32868,7 @@
       },
       "correcta": "c",
       "tema": "Prevenció de riscos laborals",
-      "opcions_barajables": false,
+      "opcions_barajables": true,
       "aparicions": [
         {
           "exam_id": "185811",
@@ -33024,7 +33024,7 @@
       },
       "correcta": "b",
       "tema": "Protecció de dades",
-      "opcions_barajables": true,
+      "opcions_barajables": false,
       "aparicions": [
         {
           "exam_id": "185811",
@@ -33440,7 +33440,7 @@
       },
       "correcta": "d",
       "tema": "Règim local",
-      "opcions_barajables": true,
+      "opcions_barajables": false,
       "aparicions": [
         {
           "exam_id": "189532",
@@ -33520,7 +33520,7 @@
       },
       "correcta": "a",
       "tema": "Estatut d'Autonomia de les Illes Balears",
-      "opcions_barajables": true,
+      "opcions_barajables": false,
       "aparicions": [
         {
           "exam_id": "189532",
@@ -33680,7 +33680,7 @@
       },
       "correcta": "a",
       "tema": "Règim local",
-      "opcions_barajables": false,
+      "opcions_barajables": true,
       "aparicions": [
         {
           "exam_id": "189532",
@@ -34880,7 +34880,7 @@
       },
       "correcta": "b",
       "tema": "Agenda 2030 i sostenibilitat",
-      "opcions_barajables": false,
+      "opcions_barajables": true,
       "aparicions": [
         {
           "exam_id": "189713",
@@ -35080,7 +35080,7 @@
       },
       "correcta": "d",
       "tema": "Constitució Espanyola",
-      "opcions_barajables": true,
+      "opcions_barajables": false,
       "aparicions": [
         {
           "exam_id": "189768",
@@ -35200,7 +35200,7 @@
       },
       "correcta": "c",
       "tema": "Constitució Espanyola",
-      "opcions_barajables": true,
+      "opcions_barajables": false,
       "aparicions": [
         {
           "exam_id": "189768",
@@ -35960,7 +35960,7 @@
       },
       "correcta": "b",
       "tema": "Consells Insulars i Consell de Mallorca",
-      "opcions_barajables": false,
+      "opcions_barajables": true,
       "aparicions": [
         {
           "exam_id": "189768",
@@ -36180,7 +36180,7 @@
       },
       "correcta": "d",
       "tema": "Prevenció de riscos laborals",
-      "opcions_barajables": false,
+      "opcions_barajables": true,
       "aparicions": [
         {
           "exam_id": "189768",
@@ -36280,7 +36280,7 @@
       },
       "correcta": "b",
       "tema": "Protecció de dades",
-      "opcions_barajables": true,
+      "opcions_barajables": false,
       "aparicions": [
         {
           "exam_id": "189768",
@@ -36320,7 +36320,7 @@
       },
       "correcta": "c",
       "tema": "Protecció de dades",
-      "opcions_barajables": false,
+      "opcions_barajables": true,
       "aparicions": [
         {
           "exam_id": "189768",
@@ -36360,7 +36360,7 @@
       },
       "correcta": "a",
       "tema": "Igualtat i violència de gènere",
-      "opcions_barajables": false,
+      "opcions_barajables": true,
       "aparicions": [
         {
           "exam_id": "189768",
@@ -36500,7 +36500,7 @@
       },
       "correcta": "b",
       "tema": "Transparència i bon govern",
-      "opcions_barajables": false,
+      "opcions_barajables": true,
       "aparicions": [
         {
           "exam_id": "189768",
@@ -36740,7 +36740,7 @@
       },
       "correcta": "d",
       "tema": "Protecció de dades",
-      "opcions_barajables": false,
+      "opcions_barajables": true,
       "aparicions": [
         {
           "exam_id": "189768",
