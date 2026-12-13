@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-10T16:26:46Z",
+  "generated_at": "2026-12-13T11:46:52Z",
   "idioma": "ca",
   "stats": {
     "total_exams": 24,
@@ -45,6 +45,20 @@
       "categoria": "Administració especial – Fisioteràpia (COP01/25)",
       "subgrup": "A2",
       "idioma_original": "ca",
+      "convocatories_compartides": [
+        {
+          "exam_id": "2792",
+          "categoria": "Enginyeria Tècnica Informàtica (COP02/25)"
+        },
+        {
+          "exam_id": "2788",
+          "categoria": "Enginyeria Tècnica Telemàtica (COP09/25)"
+        },
+        {
+          "exam_id": "2790",
+          "categoria": "Treball Social (COP10/24)"
+        }
+      ],
       "fitxer_preguntes": "downloads/2791/Qüestionari català.pdf",
       "fitxer_respostes": "downloads/2791/Full de respostes.pdf",
       "total_preguntes": 90
@@ -65,6 +79,16 @@
       "categoria": "Administració especial – Psicologia (COP04/25)",
       "subgrup": "A1",
       "idioma_original": "ca",
+      "convocatories_compartides": [
+        {
+          "exam_id": "2937",
+          "categoria": "Prevenció de Riscos Laborals (COP07/25)"
+        },
+        {
+          "exam_id": "2938",
+          "categoria": "Metge/Metgessa (COP08/25)"
+        }
+      ],
       "fitxer_preguntes": "downloads/2936/Qüestionari_2.pdf",
       "fitxer_respostes": "downloads/2936/Full de respostes_Model 2.pdf",
       "total_preguntes": 100
@@ -75,6 +99,12 @@
       "categoria": "Administració especial – Infermeria (COP14/25)",
       "subgrup": "A2",
       "idioma_original": "ca",
+      "convocatories_compartides": [
+        {
+          "exam_id": "3165",
+          "categoria": "Terapeuta Ocupacional (COP15/25)"
+        }
+      ],
       "fitxer_preguntes": "downloads/3163/Qüestionari 1.pdf",
       "fitxer_respostes": "downloads/3163/Full de respostes qüestionari 1.pdf",
       "total_preguntes": 90
